@@ -1,0 +1,5 @@
+# Local cross-encoder reranker (BAAI/bge-reranker-base) - pulls in torch (large)
+sentence-transformers
+# Cohere reranker / Ollama alternatives
+langchain-cohere
+langchain-ollama

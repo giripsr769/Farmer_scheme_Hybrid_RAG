@@ -1,0 +1,421 @@
+[
+  {
+    "question": "What is the subsidy for women fish vendors in Goa?",
+    "expected_urls": [
+      "https://www.myscheme.gov.in/schemes/fafvrdfparfv"
+    ],
+    "expected_fact": "₹12,000",
+    "tier": "easy"
+  },
+  {
+    "question": "How much subsidy do I get for an onion storage structure in Rajasthan?",
+    "expected_urls": [
+      "https://www.myscheme.gov.in/schemes/klpbs"
+    ],
+    "expected_fact": "87,500",
+    "tier": "easy"
+  },
+  {
+    "question": "What is the maximum subsidy for SC families on the auction of notified waters for fisheries in Haryana?",
+    "expected_urls": [
+      "https://www.myscheme.gov.in/schemes/faotaaonw"
+    ],
+    "expected_fact": "5,00,000",
+    "tier": "easy"
+  },
+  {
+    "question": "What assistance is given for wire fencing around the farm in Gujarat?",
+    "expected_urls": [
+      "https://www.myscheme.gov.in/schemes/wfafcp"
+    ],
+    "expected_fact": "₹200",
+    "tier": "easy"
+  },
+  {
+    "question": "How much money can a Scheduled Caste beneficiary get to build a cattle shed for two animals in Gujarat?",
+    "expected_urls": [
+      "https://www.myscheme.gov.in/schemes/csssscspscc",
+      "https://www.myscheme.gov.in/schemes/afcgwtb"
+    ],
+    "expected_fact": "₹30,000",
+    "tier": "easy"
+  },
+  {
+    "question": "Is there a subsidy for Lakadong turmeric planting material in the North East?",
+    "expected_urls": [
+      "https://www.myscheme.gov.in/schemes/poesoisincoltha"
+    ],
+    "expected_fact": "30,000",
+    "tier": "easy"
+  },
+  {
+    "question": "What is the grant for traditional makhana tools in Bihar?",
+    "expected_urls": [
+      "https://www.myscheme.gov.in/schemes/mvyb"
+    ],
+    "expected_fact": "16,575",
+    "tier": "easy"
+  },
+  {
+    "question": "What subsidy is given on Swarn Vaidehi makhana seeds?",
+    "expected_urls": [
+      "https://www.myscheme.gov.in/schemes/mbyb"
+    ],
+    "expected_fact": "4,950",
+    "tier": "easy"
+  },
+  {
+    "question": "How much grant do I get for reactivating a mechanised wooden boat in Puducherry?",
+    "expected_urls": [
+      "https://www.myscheme.gov.in/schemes/fgrmb-faascdmf"
+    ],
+    "expected_fact": "₹10,000",
+    "tier": "easy"
+  },
+  {
+    "question": "What is the maximum loan for persons with disabilities for farming in Haryana?",
+    "expected_urls": [
+      "https://www.myscheme.gov.in/schemes/aapd"
+    ],
+    "expected_fact": "10,00,000",
+    "tier": "easy"
+  },
+  {
+    "question": "What assistance do Scheduled Tribe beneficiaries get for fish cage culture in Gujarat?",
+    "expected_urls": [
+      "https://www.myscheme.gov.in/schemes/ifspiftfcguj"
+    ],
+    "expected_fact": "60%",
+    "tier": "easy"
+  },
+  {
+    "question": "How much is the grant per dose of sex-sorted semen in Uttarakhand?",
+    "expected_urls": [
+      "https://www.myscheme.gov.in/schemes/slfsss"
+    ],
+    "expected_fact": "₹400",
+    "tier": "easy"
+  },
+  {
+    "question": "What subsidy is available on power tillers and harvesters in Meghalaya?",
+    "expected_urls": [
+      "https://www.myscheme.gov.in/schemes/sams"
+    ],
+    "expected_fact": "50%",
+    "tier": "easy"
+  },
+  {
+    "question": "How much support per hectare do dragon fruit farmers get in the first year in Bihar?",
+    "expected_urls": [
+      "https://www.myscheme.gov.in/schemes/mbydfvy"
+    ],
+    "expected_fact": "1,80,000",
+    "tier": "easy"
+  },
+  {
+    "question": "What interest subvention is given on crop loans through Kisan Credit Card in Gujarat?",
+    "expected_urls": [
+      "https://www.myscheme.gov.in/schemes/fafiskc"
+    ],
+    "expected_fact": "4%",
+    "tier": "easy"
+  },
+  {
+    "question": "Is the fodder minikit free for farmers in Gujarat?",
+    "expected_urls": [
+      "https://www.myscheme.gov.in/schemes/sofmg"
+    ],
+    "expected_fact": "Free",
+    "tier": "easy"
+  },
+  {
+    "question": "What is the subsidy for Rhizobium in Tamil Nadu?",
+    "expected_urls": [
+      "https://www.myscheme.gov.in/schemes/dor"
+    ],
+    "expected_fact": "₹100",
+    "tier": "easy"
+  },
+  {
+    "question": "What is the subsidy for a 40 bird poultry unit for Divyang people?",
+    "expected_urls": [
+      "https://www.myscheme.gov.in/schemes/sse40rbudp"
+    ],
+    "expected_fact": "7200",
+    "tier": "easy"
+  },
+  {
+    "question": "What is the Krishi Input Anudan per hectare for irrigated land in Bihar?",
+    "expected_urls": [
+      "https://www.myscheme.gov.in/schemes/kiay"
+    ],
+    "expected_fact": "17,000",
+    "tier": "easy"
+  },
+  {
+    "question": "How much subsidy per male calf for castration in Gujarat?",
+    "expected_urls": [
+      "https://www.myscheme.gov.in/schemes/ics"
+    ],
+    "expected_fact": "₹500",
+    "tier": "easy"
+  },
+  {
+    "question": "What subsidy is given for setting up vermicompost units in Uttarakhand?",
+    "expected_urls": [
+      "https://www.myscheme.gov.in/schemes/evcu"
+    ],
+    "expected_fact": "33,300",
+    "tier": "easy"
+  },
+  {
+    "question": "What is the value of the fish training kit for tribal trainees in Gujarat?",
+    "expected_urls": [
+      "https://www.myscheme.gov.in/schemes/ifpiftrainingkitguj"
+    ],
+    "expected_fact": "2,500",
+    "tier": "easy"
+  },
+  {
+    "question": "What subsidy is there for water carrying pipes for pulses in Tamil Nadu?",
+    "expected_urls": [
+      "https://www.myscheme.gov.in/schemes/pcwfstfpi"
+    ],
+    "expected_fact": "15,000",
+    "tier": "easy"
+  },
+  {
+    "question": "How many hectares of private ponds will be renovated in Bihar?",
+    "expected_urls": [
+      "https://www.myscheme.gov.in/schemes/ntkjky"
+    ],
+    "expected_fact": "150 hectares",
+    "tier": "easy"
+  },
+  {
+    "question": "Government help for a farmer who wants to store onions after harvest",
+    "expected_urls": [
+      "https://www.myscheme.gov.in/schemes/klpbs"
+    ],
+    "expected_fact": "87,500",
+    "tier": "hard"
+  },
+  {
+    "question": "My family is Scheduled Caste and we bid for fishing ponds. Is there any support on the auction cost?",
+    "expected_urls": [
+      "https://www.myscheme.gov.in/schemes/faotaaonw"
+    ],
+    "expected_fact": "5,00,000",
+    "tier": "hard"
+  },
+  {
+    "question": "I want to protect my crops from wild animals with a fence. How much will the govt pay per metre?",
+    "expected_urls": [
+      "https://www.myscheme.gov.in/schemes/wfafcp"
+    ],
+    "expected_fact": "₹200",
+    "tier": "hard"
+  },
+  {
+    "question": "Financial help to build a shelter for my two cows, I belong to a scheduled caste",
+    "expected_urls": [
+      "https://www.myscheme.gov.in/schemes/csssscspscc",
+      "https://www.myscheme.gov.in/schemes/afcgwtb"
+    ],
+    "expected_fact": "₹30,000",
+    "tier": "hard"
+  },
+  {
+    "question": "Scheme for growing turmeric in the north eastern hills",
+    "expected_urls": [
+      "https://www.myscheme.gov.in/schemes/poesoisincoltha"
+    ],
+    "expected_fact": "30,000",
+    "tier": "hard"
+  },
+  {
+    "question": "Support for farmers who cultivate fox nut",
+    "expected_urls": [
+      "https://www.myscheme.gov.in/schemes/mvyb",
+      "https://www.myscheme.gov.in/schemes/mbyb"
+    ],
+    "expected_fact": null,
+    "tier": "hard"
+  },
+  {
+    "question": "My fishing boat engine is dead and the boat is not running. Is there a grant to restart it?",
+    "expected_urls": [
+      "https://www.myscheme.gov.in/schemes/fgrmb-faascdmf"
+    ],
+    "expected_fact": "₹10,000",
+    "tier": "hard"
+  },
+  {
+    "question": "Loan for a handicapped person to start farming",
+    "expected_urls": [
+      "https://www.myscheme.gov.in/schemes/aapd"
+    ],
+    "expected_fact": "10,00,000",
+    "tier": "hard"
+  },
+  {
+    "question": "Help for getting better calves through artificial insemination, how much per dose?",
+    "expected_urls": [
+      "https://www.myscheme.gov.in/schemes/slfsss"
+    ],
+    "expected_fact": "₹400",
+    "tier": "hard"
+  },
+  {
+    "question": "Money to start a dragon fruit orchard",
+    "expected_urls": [
+      "https://www.myscheme.gov.in/schemes/mbydfvy"
+    ],
+    "expected_fact": "1,80,000",
+    "tier": "hard"
+  },
+  {
+    "question": "Free seeds for growing cattle feed grass",
+    "expected_urls": [
+      "https://www.myscheme.gov.in/schemes/sofmg",
+      "https://www.myscheme.gov.in/schemes/fmscspscc"
+    ],
+    "expected_fact": null,
+    "tier": "hard"
+  },
+  {
+    "question": "Bacterial culture for pulses seed farms, how much assistance?",
+    "expected_urls": [
+      "https://www.myscheme.gov.in/schemes/dor"
+    ],
+    "expected_fact": "₹100",
+    "tier": "hard"
+  },
+  {
+    "question": "Subsidy to make compost with earthworms",
+    "expected_urls": [
+      "https://www.myscheme.gov.in/schemes/evcu"
+    ],
+    "expected_fact": "33,300",
+    "tier": "hard"
+  },
+  {
+    "question": "Nets and gear for tribal fishermen after finishing their training",
+    "expected_urls": [
+      "https://www.myscheme.gov.in/schemes/ifpiftrainingkitguj"
+    ],
+    "expected_fact": "2,500",
+    "tier": "hard"
+  },
+  {
+    "question": "Irrigation pipe subsidy for pulses growers",
+    "expected_urls": [
+      "https://www.myscheme.gov.in/schemes/pcwfstfpi"
+    ],
+    "expected_fact": "15,000",
+    "tier": "hard"
+  },
+  {
+    "question": "Per hectare input support for farmers in flood-hit panchayats",
+    "expected_urls": [
+      "https://www.myscheme.gov.in/schemes/kiay"
+    ],
+    "expected_fact": "17,000",
+    "tier": "hard"
+  },
+  {
+    "question": "Government payment for castrating bulls",
+    "expected_urls": [
+      "https://www.myscheme.gov.in/schemes/ics"
+    ],
+    "expected_fact": "₹500",
+    "tier": "hard"
+  },
+  {
+    "question": "Divyang person wanting to start a backyard poultry business, what does the govt give?",
+    "expected_urls": [
+      "https://www.myscheme.gov.in/schemes/sse40rbudp"
+    ],
+    "expected_fact": "7200",
+    "tier": "hard"
+  },
+  {
+    "question": "Fishing support for Scheduled Tribe people in Gujarat",
+    "expected_urls": [
+      "https://www.myscheme.gov.in/schemes/ifspiftfcguj",
+      "https://www.myscheme.gov.in/schemes/ifpiftrainingkitguj"
+    ],
+    "expected_fact": "60%",
+    "tier": "facet"
+  },
+  {
+    "question": "Livestock unit help for unemployed Scheduled Caste youth in Haryana",
+    "expected_urls": [
+      "https://www.myscheme.gov.in/schemes/speoscelu",
+      "https://www.myscheme.gov.in/schemes/speoselummapuy"
+    ],
+    "expected_fact": null,
+    "tier": "facet"
+  },
+  {
+    "question": "Assistance for Scheduled Caste people to build a cattle shed in Gujarat",
+    "expected_urls": [
+      "https://www.myscheme.gov.in/schemes/csssscspscc",
+      "https://www.myscheme.gov.in/schemes/afcgwtb"
+    ],
+    "expected_fact": "₹30,000",
+    "tier": "facet"
+  },
+  {
+    "question": "Farming loan scheme for disabled people in Haryana",
+    "expected_urls": [
+      "https://www.myscheme.gov.in/schemes/aapd"
+    ],
+    "expected_fact": "10,00,000",
+    "tier": "facet"
+  },
+  {
+    "question": "Subsidy for women fish vendors",
+    "expected_urls": [
+      "https://www.myscheme.gov.in/schemes/fafvrdfparfv"
+    ],
+    "expected_fact": "₹12,000",
+    "tier": "facet"
+  },
+  {
+    "question": "Poultry scheme for divyang people",
+    "expected_urls": [
+      "https://www.myscheme.gov.in/schemes/sse40rbudp"
+    ],
+    "expected_fact": "7200",
+    "tier": "facet"
+  },
+  {
+    "question": "Which scheme gives free laptops to engineering students?",
+    "expected_urls": [],
+    "expected_fact": null,
+    "out_of_scope": true,
+    "tier": "out_of_scope"
+  },
+  {
+    "question": "What is the weather in Delhi today?",
+    "expected_urls": [],
+    "expected_fact": null,
+    "out_of_scope": true,
+    "tier": "out_of_scope"
+  },
+  {
+    "question": "How do I apply for a passport?",
+    "expected_urls": [],
+    "expected_fact": null,
+    "out_of_scope": true,
+    "tier": "out_of_scope"
+  },
+  {
+    "question": "Who won the cricket world cup?",
+    "expected_urls": [],
+    "expected_fact": null,
+    "out_of_scope": true,
+    "tier": "out_of_scope"
+  }
+]

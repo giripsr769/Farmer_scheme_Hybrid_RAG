@@ -1,0 +1,8494 @@
+{
+ "items": {
+  "https://www.myscheme.gov.in/schemes/syss": {
+   "hash": "6dc7298444ec257d",
+   "name": "Skilled Youth Startup Scheme",
+   "facts": {
+    "sectors": [
+     "dairy_livestock",
+     "crops",
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "persons_with_disabilities",
+     "general_farmers"
+    ],
+    "scheme_type": "loan",
+    "max_amount_inr": 2000000,
+    "subsidy_percent": 50.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "dairy_livestock",
+     "crops",
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "persons_with_disabilities",
+     "general_farmers"
+    ],
+    "scheme_type": "loan",
+    "max_amount_inr": 2000000,
+    "subsidy_percent": 50.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/kbpyy": {
+   "hash": "1d02f01d85a52e3b",
+   "name": "Krishak Bakri Palan Yojna",
+   "facts": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "women",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 60.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "women",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 60.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/mmkssy-assam": {
+   "hash": "7e1e1cfd7267340b",
+   "name": "Mukhya Mantri Krishi Sa Sajuli Yozana - Assam",
+   "facts": {
+    "sectors": [
+     "farm_mechanization"
+    ],
+    "beneficiaries": [
+     "small_marginal_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 5000,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "farm_mechanization"
+    ],
+    "beneficiaries": [
+     "small_marginal_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 5000,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/uppy": {
+   "hash": "89fd8dd32aa506f7",
+   "name": "Uttam Pashu Puraskar Yojana",
+   "facts": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 1000,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 1000,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/cctofp": {
+   "hash": "2e77f54a212b72ae",
+   "name": "Community Canning & Training On Fruit Preservation",
+   "facts": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "women"
+    ],
+    "scheme_type": "training",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "women"
+    ],
+    "scheme_type": "training",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/sse25krbust": {
+   "hash": "8fae970d4b306dcf",
+   "name": "Subsidy Scheme On Establishment Of - 25 Kadaknath/R.I.R. Birds Unit To Scheduled Tribes",
+   "facts": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "st",
+     "women"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 4500,
+    "subsidy_percent": 75.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "st",
+     "women"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 4500,
+    "subsidy_percent": 75.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/madilu": {
+   "hash": "f27716653f2a02d6",
+   "name": "Madilu Kit",
+   "facts": {
+    "sectors": [
+     "skills_training",
+     "other"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "training",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "skills_training",
+     "other"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "training",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/ssieemaf": {
+   "hash": "af1b0e61b6ef01df",
+   "name": "Scheme For Subsidy On Interest For Establishment Of 1 To 20 Milch Animal Farm",
+   "facts": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 12.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 12.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/ioaibfcpbic": {
+   "hash": "567663050bd593ca",
+   "name": "Incentive To Owners Of Artificial Insemination Born Female Calf Through Pure Breeding In Indigenous Cow",
+   "facts": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 3000,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 3000,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/itg": {
+   "hash": "b8fc53daded631a9",
+   "name": "Incentive To Girls",
+   "facts": {
+    "sectors": [
+     "other"
+    ],
+    "beneficiaries": [
+     "women"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 40000,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "other"
+    ],
+    "beneficiaries": [
+     "women"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 40000,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/fapsnsrna": {
+   "hash": "2e9688e5fe36c77b",
+   "name": "Financial Assistance To Purchase Singel Net / Small Rampon Net & Its Accessories",
+   "facts": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "fishermen"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 50000,
+    "subsidy_percent": 50.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "fishermen"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 50000,
+    "subsidy_percent": 50.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/fatpomo2t5ffttfc": {
+   "hash": "44f9abd4ccd3965e",
+   "name": "Financial Assistance to Purchase Outboard Motor of 2HP to 5 HP for Fitting to the Fishing Canoe",
+   "facts": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "women",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 36000,
+    "subsidy_percent": 60.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "women",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 36000,
+    "subsidy_percent": 60.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/fapcnfclt26ffiw": {
+   "hash": "85aaee67a9eb7ef5",
+   "name": "Financial Assistance to Purchase/Construct New Fishing Craft less than 26 feet for Fishing in Inland Waters of Goa",
+   "facts": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "women",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 36000,
+    "subsidy_percent": 60.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "women",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 36000,
+    "subsidy_percent": 60.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/fafvrdfparfv": {
+   "hash": "873eb451fab81f01",
+   "name": "Financial Assistance to the Fish Vendors Registered with the Directorate of Fisheries to Purchase the Accessories Required for Fish Vending",
+   "facts": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "fishermen",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 12000,
+    "subsidy_percent": 60.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "fishermen",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 12000,
+    "subsidy_percent": 60.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/fapsna": {
+   "hash": "4d0193ecaf80fd32",
+   "name": "Financial Assistance for Purchase of Stake Net and its Accessories",
+   "facts": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "women",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 36000,
+    "subsidy_percent": 60.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "women",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 36000,
+    "subsidy_percent": 60.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/sib": {
+   "hash": "3ea5595ff318c2dd",
+   "name": "Supply of Insulated Boxes",
+   "facts": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "fishermen"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 15000,
+    "subsidy_percent": 75.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "fishermen"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 15000,
+    "subsidy_percent": 75.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/fapllf": {
+   "hash": "66e0421014393aac",
+   "name": "Financial Assistance for the Purchase of Lifejackets and Lifebuoys for Fishermen",
+   "facts": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "fishermen"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 1500,
+    "subsidy_percent": 50.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "fishermen"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 1500,
+    "subsidy_percent": 50.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/mkuy": {
+   "hash": "abe404a4d6cb0d00",
+   "name": "Mukhya mantri Krishak Udyami Yojana",
+   "facts": {
+    "sectors": [
+     "credit_insurance",
+     "other"
+    ],
+    "beneficiaries": [
+     "women",
+     "sc",
+     "st",
+     "general_farmers"
+    ],
+    "scheme_type": "loan",
+    "max_amount_inr": 1800000,
+    "subsidy_percent": 30.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "credit_insurance",
+     "other"
+    ],
+    "beneficiaries": [
+     "women",
+     "sc",
+     "st",
+     "general_farmers"
+    ],
+    "scheme_type": "loan",
+    "max_amount_inr": 1800000,
+    "subsidy_percent": 30.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/spwfrpsmb-faascdmf": {
+   "hash": "e458f323404d92d3",
+   "name": "Subsidy for the Purchase of Wooden/Fiber Reinforced Plastic/Steel Mechanised Boats",
+   "facts": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "fishermen"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 1100000,
+    "subsidy_percent": 50.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "fishermen"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 1100000,
+    "subsidy_percent": 50.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/gspv": {
+   "hash": "d9d26ca176a7f97f",
+   "name": "Grant of Subsidy for Procurement of Vehicle",
+   "facts": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "fishermen"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 500000,
+    "subsidy_percent": 50.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "fishermen"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 500000,
+    "subsidy_percent": 50.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/phms": {
+   "hash": "003b76883b713a11",
+   "name": "Post Harvest Marketing Scheme",
+   "facts": {
+    "sectors": [
+     "storage_processing_marketing"
+    ],
+    "beneficiaries": [
+     "farmer_groups"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 200000,
+    "subsidy_percent": 50.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "storage_processing_marketing"
+    ],
+    "beneficiaries": [
+     "farmer_groups"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 200000,
+    "subsidy_percent": 50.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/ascfiscmpa": {
+   "hash": "24939ba5777faf75",
+   "name": "Assistance to Scheduled Caste Farmers for Installation of Submersible / Centrifugal Motor Pumpsets With Accessories",
+   "facts": {
+    "sectors": [
+     "irrigation_water"
+    ],
+    "beneficiaries": [
+     "sc"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 60000,
+    "subsidy_percent": 90.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "irrigation_water"
+    ],
+    "beneficiaries": [
+     "sc"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 60000,
+    "subsidy_percent": 90.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/mhh": {
+   "hash": "8bda0d837e8026e9",
+   "name": "Maintenance of Horti Hubs",
+   "facts": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "training",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "training",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/arsls": {
+   "hash": "14276a5e453d5598",
+   "name": "Agriculture Research Stations and Laboratories Scheme",
+   "facts": {
+    "sectors": [
+     "crops",
+     "other"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "training",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "crops",
+     "other"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "training",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/oms": {
+   "hash": "2ce01082a010661c",
+   "name": "Organic Manure Scheme",
+   "facts": {
+    "sectors": [
+     "crops",
+     "other"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "training",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "crops",
+     "other"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "training",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/sams": {
+   "hash": "16459929926744e7",
+   "name": "Supply of Agriculture Machineries Scheme",
+   "facts": {
+    "sectors": [
+     "farm_mechanization"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 50.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "farm_mechanization"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 50.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/ky": {
+   "hash": "96ca56ed0fff02a0",
+   "name": "Krishi Yantra",
+   "facts": {
+    "sectors": [
+     "farm_mechanization"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "small_marginal_farmers",
+     "women"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 100000,
+    "subsidy_percent": 50.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "farm_mechanization"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "small_marginal_farmers",
+     "women"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 100000,
+    "subsidy_percent": 50.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/wit": {
+   "hash": "c3a2acdd2466e213",
+   "name": "Walk In Tunnel",
+   "facts": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": null,
+    "subsidy_percent": 50.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": null,
+    "subsidy_percent": 50.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/abn": {
+   "hash": "57da6b47dd71a742",
+   "name": "Anti Bird Net",
+   "facts": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 50.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 50.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/csssscspscc": {
+   "hash": "eec799dad670e6d7",
+   "name": "Cattle Shed Subsidy Scheme under Scheduled Castes Sub Plan (SC Category)",
+   "facts": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "sc"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 30000,
+    "subsidy_percent": 50.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "sc"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 30000,
+    "subsidy_percent": 50.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/apdccsifdsgc": {
+   "hash": "1492604ef5b5184a",
+   "name": "Assistance for Power Driven Chaff Cutter Scheme under Integrated Fodder Development Scheme (General Category)",
+   "facts": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 18000,
+    "subsidy_percent": 75.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 18000,
+    "subsidy_percent": 75.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/beds": {
+   "hash": "f825aca878fd7241",
+   "name": "Buffalo Entrepreneurship Development Scheme",
+   "facts": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "women",
+     "persons_with_disabilities",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 59100,
+    "subsidy_percent": 60.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "women",
+     "persons_with_disabilities",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 59100,
+    "subsidy_percent": 60.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/aapd": {
+   "hash": "9ebf59db0df0844e",
+   "name": "Agricultural Activities for Persons with Disabilities",
+   "facts": {
+    "sectors": [
+     "fisheries",
+     "dairy_livestock",
+     "crops"
+    ],
+    "beneficiaries": [
+     "persons_with_disabilities"
+    ],
+    "scheme_type": "loan",
+    "max_amount_inr": 1000000,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "fisheries",
+     "dairy_livestock",
+     "crops"
+    ],
+    "beneficiaries": [
+     "persons_with_disabilities"
+    ],
+    "scheme_type": "loan",
+    "max_amount_inr": 1000000,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/ntkjky": {
+   "hash": "0d0589b99147fa35",
+   "name": "Niji Talabon Ka Jirnoddhar Ki Yojana",
+   "facts": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 600000,
+    "subsidy_percent": 40.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 600000,
+    "subsidy_percent": 40.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/docsos": {
+   "hash": "ba04f6175f43e19a",
+   "name": "Distribution of Certified Seeds-Oil Seeds",
+   "facts": {
+    "sectors": [
+     "seeds_inputs"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 1200,
+    "subsidy_percent": 50.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "seeds_inputs"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 1200,
+    "subsidy_percent": 50.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/dor": {
+   "hash": "4fb77e5991b1ac30",
+   "name": "Distribution of Rhizobium",
+   "facts": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 100,
+    "subsidy_percent": 50.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 100,
+    "subsidy_percent": 50.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/ahtn": {
+   "hash": "0d45f7f2bb5b8ab0",
+   "name": "Animal Husbandry",
+   "facts": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 75.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 75.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/aspie": {
+   "hash": "46a81f3542c25257",
+   "name": "Afforestation Schemes Providing Incentives And Employment To Tribals In Forest",
+   "facts": {
+    "sectors": [
+     "forestry"
+    ],
+    "beneficiaries": [
+     "st"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "forestry"
+    ],
+    "beneficiaries": [
+     "st"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/obdopmtig": {
+   "hash": "d73215b7174c168b",
+   "name": "Organizing Block Demonstration on Polythene Mulch Technology in Groundnut",
+   "facts": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   },
+   "rejected": [
+    "max_amount_inr=8000"
+   ],
+   "raw": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 8000,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/pocs": {
+   "hash": "127a2c9c2b987809",
+   "name": "Production Of Certified Seeds",
+   "facts": {
+    "sectors": [
+     "seeds_inputs",
+     "crops"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 1000,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "seeds_inputs",
+     "crops"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 1000,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/v-vhcs": {
+   "hash": "d8e1f8d9ceed8896",
+   "name": "Ved-Vyas Housing Construction Scheme",
+   "facts": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "fishermen",
+     "women",
+     "persons_with_disabilities"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 120000,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "fishermen",
+     "women",
+     "persons_with_disabilities"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 120000,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/mbydfvy": {
+   "hash": "5c1a42135462e985",
+   "name": "Mukhyamantri Bagwani Mission: Dragon Fruit Vikas Yojana",
+   "facts": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "women",
+     "general_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 180000,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "women",
+     "general_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 180000,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/kiay": {
+   "hash": "78862d8685cae9f1",
+   "name": "Krishi Input Anudan Yojana",
+   "facts": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 22500,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 22500,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/mvyb": {
+   "hash": "b3e90c2fbda56d51",
+   "name": "Makhana Vikas Yojana",
+   "facts": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "women",
+     "general_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 16575,
+    "subsidy_percent": 75.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "women",
+     "general_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 16575,
+    "subsidy_percent": 75.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/gtiar": {
+   "hash": "64da546c73a66481",
+   "name": "Gausevak Training (Initial and Refresher)",
+   "facts": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "youth"
+    ],
+    "scheme_type": "training",
+    "max_amount_inr": 7200,
+    "subsidy_percent": 100.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "youth"
+    ],
+    "scheme_type": "training",
+    "max_amount_inr": 7200,
+    "subsidy_percent": 100.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/tws": {
+   "hash": "4dd6bf745b88cf7f",
+   "name": "Tap Water Scheme (Nal Jal Yojana)",
+   "facts": {
+    "sectors": [
+     "irrigation_water"
+    ],
+    "beneficiaries": [],
+    "scheme_type": "free_supply",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "irrigation_water"
+    ],
+    "beneficiaries": [],
+    "scheme_type": "free_supply",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/kpyg": {
+   "hash": "d3e42c07d99a4ad9",
+   "name": "Kisan Parivahan Yojana",
+   "facts": {
+    "sectors": [
+     "farm_mechanization"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "women",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 75000,
+    "subsidy_percent": 35.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "farm_mechanization"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "women",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 75000,
+    "subsidy_percent": 35.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/spfasae": {
+   "hash": "6a2f010f244e8729",
+   "name": "Scheme to Provide Financial Assistance to Farmers for Purchasing Sanedo Agricultural Equipment",
+   "facts": {
+    "sectors": [
+     "farm_mechanization"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 25000,
+    "subsidy_percent": 25.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "farm_mechanization"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 25000,
+    "subsidy_percent": 25.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/sapsf": {
+   "hash": "5feca1b2144a322c",
+   "name": "Scheme for Assistance on Purchase of Smartphone by the Farmers",
+   "facts": {
+    "sectors": [
+     "other"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 6000,
+    "subsidy_percent": 40.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "other"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 6000,
+    "subsidy_percent": 40.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/bvby": {
+   "hash": "825d562c19835169",
+   "name": "Bhavantar Bharpai Yojana",
+   "facts": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/eotmaf": {
+   "hash": "012544660bae3fab",
+   "name": "Establishment of 1 to 20 Milch Animal Farm",
+   "facts": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "small_marginal_farmers",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 12.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "small_marginal_farmers",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 12.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/dvrsf": {
+   "hash": "6deb242cba148119",
+   "name": "Diesel VAT Relief Scheme for Fishermen",
+   "facts": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "fishermen"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 15,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "fishermen"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 15,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/ics": {
+   "hash": "b845bd99dea3abde",
+   "name": "Intensive Castration Scheme",
+   "facts": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 500,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 500,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/spebj": {
+   "hash": "11518f029b6f02fa",
+   "name": "Subsidy to Purchase E-Bike for Journalists",
+   "facts": {
+    "sectors": [
+     "other"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 50000,
+    "subsidy_percent": 50.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "other"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 50000,
+    "subsidy_percent": 50.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/sfugp": {
+   "hash": "d3ffdf67d519eb70",
+   "name": "Scheme for Upgradation of Gaushala/ Panjrapole",
+   "facts": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 400000,
+    "subsidy_percent": 75.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 400000,
+    "subsidy_percent": 75.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/acfapsc": {
+   "hash": "313bfc94fb016e3b",
+   "name": "Assistance of Concentrate Feed After Parturition (Scheduled Caste Category)",
+   "facts": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "sc"
+    ],
+    "scheme_type": "free_supply",
+    "max_amount_inr": null,
+    "subsidy_percent": 100.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "sc"
+    ],
+    "scheme_type": "free_supply",
+    "max_amount_inr": null,
+    "subsidy_percent": 100.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/acfpagc": {
+   "hash": "2fe3d45269d8f8f0",
+   "name": "Assistance of Concentrate Feed for Pregnant Animals (General Category)",
+   "facts": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "free_supply",
+    "max_amount_inr": null,
+    "subsidy_percent": 100.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "free_supply",
+    "max_amount_inr": null,
+    "subsidy_percent": 100.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/sffppc": {
+   "hash": "d70e077133def887",
+   "name": "PMMSY: Fish Feed Plants of Production Capacity of at least 100 Ton/Day - Haryana",
+   "facts": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "sc",
+     "women",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 65000000,
+    "subsidy_percent": 60.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "sc",
+     "women",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 65000000,
+    "subsidy_percent": 60.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/enffhr": {
+   "hash": "060dcd464be43d23",
+   "name": "PMMSY: Establishment of New Freshwater Fin Fish Hatcheries-Haryana",
+   "facts": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "sc",
+     "women",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 2500000,
+    "subsidy_percent": 60.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "sc",
+     "women",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 2500000,
+    "subsidy_percent": 60.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/lfvcs": {
+   "hash": "3da81ca081dada61",
+   "name": "PMMSY: Live Fish Vending Centres Scheme - Haryana",
+   "facts": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "fishermen",
+     "sc",
+     "women"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 2000000,
+    "subsidy_percent": 60.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "fishermen",
+     "sc",
+     "women"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 2000000,
+    "subsidy_percent": 60.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/faotaaonw": {
+   "hash": "12a063cb802d8359",
+   "name": "Scheme for the Welfare of Schedule Caste Families in Fisheries Sector: Subsidy on Annual Auction of Notified Waters",
+   "facts": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "sc"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 500000,
+    "subsidy_percent": 50.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "sc"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 500000,
+    "subsidy_percent": 50.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/pashupalangbcdc": {
+   "hash": "8211b9a68e2a0ea6",
+   "name": "Pashupalan (GBCDC)",
+   "facts": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "general_farmers"
+    ],
+    "scheme_type": "loan",
+    "max_amount_inr": 100000,
+    "subsidy_percent": 85.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "general_farmers"
+    ],
+    "scheme_type": "loan",
+    "max_amount_inr": 100000,
+    "subsidy_percent": 85.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/msofru": {
+   "hash": "ac37309181f862ad",
+   "name": "Pradhan Mantri Matsya Sampada Yojana: Medium Scale Ornamental Fish Rearing Unit (Fresh Water) - Haryana",
+   "facts": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "sc",
+     "women",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 800000,
+    "subsidy_percent": 60.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "sc",
+     "women",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 800000,
+    "subsidy_percent": 60.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/pmmsycngpguj": {
+   "hash": "31cbab044ce8cf80",
+   "name": "Pradhan Mantri Matsya Sampada Yojana (PMMSY-Inland): Construction of New Grow-out Pond - Gujarat",
+   "facts": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "women",
+     "sc",
+     "st",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 420000,
+    "subsidy_percent": 60.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "women",
+     "sc",
+     "st",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 420000,
+    "subsidy_percent": 60.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/sfidfh": {
+   "hash": "d27977d12405aba1",
+   "name": "Scheme for Integrated Development for Horticulture (HRT-2)",
+   "facts": {
+    "sectors": [
+     "horticulture",
+     "farm_mechanization",
+     "storage_processing_marketing"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "horticulture",
+     "farm_mechanization",
+     "storage_processing_marketing"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/nmoeppm": {
+   "hash": "c42778b9e392a66b",
+   "name": "National Mission on Edible Oil–Oil Palm: Planting Materials",
+   "facts": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 29000,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 29000,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/nmoen": {
+   "hash": "2a09adccf2d33908",
+   "name": "National Mission on Edible Oil- Oil Palm: Nursery",
+   "facts": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 4000000,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 4000000,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/atmfcvc": {
+   "hash": "2de11f5384157f51",
+   "name": "Assistance in Trellise Mandap for Cultivation of Vegetable Crops",
+   "facts": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "sc",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 120000,
+    "subsidy_percent": 75.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "sc",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 120000,
+    "subsidy_percent": 75.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/ihdptaf": {
+   "hash": "66e32bbd54ea6cb2",
+   "name": "Integrated Horticulture Development Program for Tribal Area Farmers (TASP) HRT-3",
+   "facts": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "st"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "st"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/pmmsyc2guj": {
+   "hash": "a1b8bad26ef0af24",
+   "name": "PMMSY: Construction of Plant/Storage of Minimum 20 Tonne Capacity - Gujarat",
+   "facts": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "women",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 8000000,
+    "subsidy_percent": 60.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "women",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 8000000,
+    "subsidy_percent": 60.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/pmmsycp3guj": {
+   "hash": "ada83283da421fd6",
+   "name": "PMMSY: Construction of Plant/Storage of Minimum 30 Tonne Capacity - Gujarat",
+   "facts": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "women",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 12000000,
+    "subsidy_percent": 60.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "women",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 12000000,
+    "subsidy_percent": 60.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/dsmphsfcclomuk": {
+   "hash": "bbcb3b7ee540611b",
+   "name": "Distribution of Seeds of more productions varieties/ Hybrids varieties Seeds and fertilizer at subsidies etc. to Adivasi farmers in Tribal Area: Castor cake/Neem cake/ Liquid Fermented Organic Manure / Green manure seed (For mix in the soil) Gujarat",
+   "facts": {
+    "sectors": [
+     "seeds_inputs",
+     "crops"
+    ],
+    "beneficiaries": [
+     "st"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 9000,
+    "subsidy_percent": 75.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "seeds_inputs",
+     "crops"
+    ],
+    "beneficiaries": [
+     "st"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 9000,
+    "subsidy_percent": 75.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/dspvsfwcplguj": {
+   "hash": "ee6d962048b785c0",
+   "name": "Distribution of Seeds of more productions varieties/ Hybrids varieties Seeds and fertilizer at subsidies etc. to Adivasi farmers in Tribal Area: Water Carrying Pipe Line (TASP & OTASP) Gujarat",
+   "facts": {
+    "sectors": [
+     "seeds_inputs",
+     "irrigation_water"
+    ],
+    "beneficiaries": [
+     "st"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 22500,
+    "subsidy_percent": 75.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "seeds_inputs",
+     "irrigation_water"
+    ],
+    "beneficiaries": [
+     "st"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 22500,
+    "subsidy_percent": 75.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/dsmpvhvstguj": {
+   "hash": "9a13fbb0e5991339",
+   "name": "Distribution of Seeds of more productions varieties/ Hybrids varieties Seeds and fertilizer at subsidies etc. to Adivasi farmers in Tribal Area: Tarpaulin Gujarat",
+   "facts": {
+    "sectors": [
+     "seeds_inputs"
+    ],
+    "beneficiaries": [
+     "st"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 1875,
+    "subsidy_percent": 75.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "seeds_inputs"
+    ],
+    "beneficiaries": [
+     "st"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 1875,
+    "subsidy_percent": 75.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/pmmsyfvguj": {
+   "hash": "99fb94821d67f93d",
+   "name": "PMMSY: Three wheeler with Ice Box including e-rickshaws for fish vending - Gujarat",
+   "facts": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "women",
+     "sc",
+     "st",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 180000,
+    "subsidy_percent": 60.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "women",
+     "sc",
+     "st",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 180000,
+    "subsidy_percent": 60.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/pmmsysadsvtguj": {
+   "hash": "8205ec9cb62fd68a",
+   "name": "PMMSY: Support for Acquisition of Deep Sea Fishing Vessels for Traditional Fishermen - Gujarat",
+   "facts": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "women",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 7200000,
+    "subsidy_percent": 60.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "women",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 7200000,
+    "subsidy_percent": 60.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/pmmsyiceboxguj": {
+   "hash": "c31c07957bd26055",
+   "name": "PMMSY: Motorcycle with Ice Box - Gujarat",
+   "facts": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "women",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 45000,
+    "subsidy_percent": 60.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "women",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 45000,
+    "subsidy_percent": 60.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/lisulm": {
+   "hash": "534792584b2ac9a5",
+   "name": "National Livestock Mission: Livestock Insurance Scheme - Uttarakhand Livestock Development Board",
+   "facts": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "insurance",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "insurance",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/mtp": {
+   "hash": "b09d0dc40b1aceba",
+   "name": "Maitri Prashikshan Karyakram - Uttarakhand Livestock Development Board",
+   "facts": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "youth"
+    ],
+    "scheme_type": "training",
+    "max_amount_inr": 100,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "youth"
+    ],
+    "scheme_type": "training",
+    "max_amount_inr": 100,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/fishfarminguk": {
+   "hash": "89bf9780105ca17c",
+   "name": "Machhali Palan",
+   "facts": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "fishermen"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 10000,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "fishermen"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 10000,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/rccdcwrfv": {
+   "hash": "c63f777111e300e5",
+   "name": "Compensation for Crop Damage Caused by Wildlife (in Revenue and Forest Villages)",
+   "facts": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "insurance",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "insurance",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/copy-of-dmf-acivcu": {
+   "hash": "c79f3b14bfebb09f",
+   "name": "Development of Manures & Fertilizers: Assistance for Construction/Installation of Vermi-Compost Units",
+   "facts": {
+    "sectors": [
+     "seeds_inputs"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 7500,
+    "subsidy_percent": 75.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "seeds_inputs"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 7500,
+    "subsidy_percent": 75.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/hcpp": {
+   "hash": "2d21e4bb22582d39",
+   "name": "Hybrid Chilli Production Program",
+   "facts": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "sc"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 7000,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "sc"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 7000,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/msks": {
+   "hash": "9a4f7cd9c4be9043",
+   "name": "Mukhyamantri Sudharit Kamdhenu Scheme",
+   "facts": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 70000,
+    "subsidy_percent": 90.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 70000,
+    "subsidy_percent": 90.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/rfcp": {
+   "hash": "616c1568dd522ce4",
+   "name": "Registration for Crop Procurement",
+   "facts": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "other",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "other",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/mmgky": {
+   "hash": "4914049eef0650a0",
+   "name": "Mukhyamantri Ghasyari Kalyan Yojana",
+   "facts": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "women",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 75.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "women",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 75.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/tdphduk": {
+   "hash": "f8629183c62778a7",
+   "name": "Tea Development Programme in the Hilly Districts of Uttarakhand - Uttarakhand Tea Development Board",
+   "facts": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "other",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "other",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/dpivrcscb": {
+   "hash": "a239f1701e51eaee",
+   "name": "District Plan: Inter-Village Road Construction Scheme on Contributory Basis",
+   "facts": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": null,
+    "subsidy_percent": 75.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": null,
+    "subsidy_percent": 75.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/gscap": {
+   "hash": "e6c1920f4e203344",
+   "name": "Grant Scheme for Cultivation of Aromatic Plants - Centre for Aromatic Plants",
+   "facts": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 100000,
+    "subsidy_percent": 75.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 100000,
+    "subsidy_percent": 75.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/nss": {
+   "hash": "a9485b656abc1db0",
+   "name": "Nishadraj Scholarship Scheme",
+   "facts": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "fishermen",
+     "general_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 20000,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "fishermen",
+     "general_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 20000,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/ghc": {
+   "hash": "a5a6d16b900cc16a",
+   "name": "Greenhouse Construction",
+   "facts": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 75.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 75.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/tpedb": {
+   "hash": "ae2f0c5f56a2fd35",
+   "name": "Training Programme for Entrepreneurship Development in Biotechnology",
+   "facts": {
+    "sectors": [
+     "other"
+    ],
+    "beneficiaries": [
+     "youth"
+    ],
+    "scheme_type": "training",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "other"
+    ],
+    "beneficiaries": [
+     "youth"
+    ],
+    "scheme_type": "training",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/slfsss": {
+   "hash": "d4877b18dd8f4a7f",
+   "name": "Grant for Sex-Sorted Semen to Livestock Farmers",
+   "facts": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 400,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 400,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/sfis": {
+   "hash": "95a183d78c2ebf65",
+   "name": "State Fisheries Input Scheme",
+   "facts": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "women",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 50.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "women",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 50.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/aapcap": {
+   "hash": "1e31195234fbe4a1",
+   "name": "Aromatic Awareness Programme - Centre for Aromatic Plants",
+   "facts": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "training",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "training",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/vdaps": {
+   "hash": "aa9153b52236d53d",
+   "name": "Very Dense Apple Plantation Scheme",
+   "facts": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 1236000,
+    "subsidy_percent": 60.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 1236000,
+    "subsidy_percent": 60.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/evcu": {
+   "hash": "250ac984695949bd",
+   "name": "Establishment of Vermicompost Units",
+   "facts": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "women",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 33300,
+    "subsidy_percent": 75.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "women",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 33300,
+    "subsidy_percent": 75.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/ucuk": {
+   "hash": "606bc0bef0a3af42",
+   "name": "Udhyan Card",
+   "facts": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "other",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "other",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/ifpiftrainingkitguj": {
+   "hash": "23c876dff2cb5eb1",
+   "name": "To Increase Fish Seed Production and Inland Fisheries Resources in Tribal Areas: Training Kit - Gujarat",
+   "facts": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "st"
+    ],
+    "scheme_type": "free_supply",
+    "max_amount_inr": 2500,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "st"
+    ],
+    "scheme_type": "free_supply",
+    "max_amount_inr": 2500,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/kvny": {
+   "hash": "38f4a4882abd1085",
+   "name": "Krishi Vidya Nidhi Yojana",
+   "facts": {
+    "sectors": [
+     "other"
+    ],
+    "beneficiaries": [
+     "small_marginal_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 100000,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "other"
+    ],
+    "beneficiaries": [
+     "small_marginal_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 100000,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/ptpapmh": {
+   "hash": "4f8aab2c8e778680",
+   "name": "A Program to Provide 90 Percent Assistance in Planting Material of Horticultural Fruit Crops",
+   "facts": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 32000,
+    "subsidy_percent": 90.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 32000,
+    "subsidy_percent": 90.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/apvcrrm": {
+   "hash": "93c65e10687f7013",
+   "name": "Assistance for Planting Vegetable Crops for Raw and Ripe Mandap",
+   "facts": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 120000,
+    "subsidy_percent": 75.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 120000,
+    "subsidy_percent": 75.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/rkvp": {
+   "hash": "489545bf770af877",
+   "name": "Rashtriya Krishi Vigyan Puraskar",
+   "facts": {
+    "sectors": [
+     "crops",
+     "horticulture",
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "other",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "crops",
+     "horticulture",
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "other",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/cdpnerec": {
+   "hash": "3326542a83e5666a",
+   "name": "Coffee Development Programme in North Eastern Region: Expansion of Coffee",
+   "facts": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "st"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 50000,
+    "subsidy_percent": 50.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "st"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 50000,
+    "subsidy_percent": 50.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/hsfepqiisaradocscrnpkaos": {
+   "hash": "d6940916ccf75f10",
+   "name": "Integrated Scheme for Export Promotion & Quality Improvement in Spices and Research and Development of Cardamom: \\Small Cardamom Replanting/New Planting: Karnataka (Ha.) and other States",
+   "facts": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "sc",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 168000,
+    "subsidy_percent": 75.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "sc",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 168000,
+    "subsidy_percent": 75.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/rkvyshfshc": {
+   "hash": "afd1e03ff555795c",
+   "name": "RKVY Soil Health and Fertility - Soil Health Card",
+   "facts": {
+    "sectors": [
+     "crops",
+     "seeds_inputs"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "free_supply",
+    "max_amount_inr": 300,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "crops",
+     "seeds_inputs"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "free_supply",
+    "max_amount_inr": 300,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/nfsmcss": {
+   "hash": "13a73a74cac8b531",
+   "name": "National Food Security Mission NFSM",
+   "facts": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "small_marginal_farmers",
+     "women",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 15000,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "small_marginal_farmers",
+     "women",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 15000,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/kcc": {
+   "hash": "4f37da7f9e6b8de0",
+   "name": "Kisan Credit Card",
+   "facts": {
+    "sectors": [
+     "credit_insurance"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "loan",
+    "max_amount_inr": null,
+    "subsidy_percent": 4.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "credit_insurance"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "loan",
+    "max_amount_inr": null,
+    "subsidy_percent": 4.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/isfepqiisaradocscildrwhs": {
+   "hash": "c1e93bbc98873c56",
+   "name": "Integrated Scheme for Export Promotion & Quality Improvement in Spices and Research and Development of Cardamom:Small Cardamom Irrigation Land Development : Rain water harvesting structure (nos)",
+   "facts": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 40000,
+    "subsidy_percent": 75.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 40000,
+    "subsidy_percent": 75.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/ky-smsp": {
+   "hash": "57f9d26a587ad10f",
+   "name": "Krishonnati Yojana - Sub Mission On Seed And Planting Material (SMSP)",
+   "facts": {
+    "sectors": [
+     "seeds_inputs"
+    ],
+    "beneficiaries": [],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 11500000,
+    "subsidy_percent": 75.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "seeds_inputs"
+    ],
+    "beneficiaries": [],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 11500000,
+    "subsidy_percent": 75.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/cmsguy": {
+   "hash": "af44fea273d091ff",
+   "name": "Chief Minister Samagra Gramya Unnayan Yojana",
+   "facts": {
+    "sectors": [
+     "farm_mechanization",
+     "fisheries",
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 70.0
+   },
+   "rejected": [
+    "max_amount_inr=550000"
+   ],
+   "raw": {
+    "sectors": [
+     "farm_mechanization",
+     "fisheries",
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 550000,
+    "subsidy_percent": 70.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/km": {
+   "hash": "76527f6245a786cd",
+   "name": "Krushi Mahotsav",
+   "facts": {
+    "sectors": [
+     "crops",
+     "seeds_inputs",
+     "farm_mechanization"
+    ],
+    "beneficiaries": [
+     "general_farmers",
+     "women"
+    ],
+    "scheme_type": "other",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "crops",
+     "seeds_inputs",
+     "farm_mechanization"
+    ],
+    "beneficiaries": [
+     "general_farmers",
+     "women"
+    ],
+    "scheme_type": "other",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/mksy": {
+   "hash": "71b46336409bef52",
+   "name": "Mukhyamantri Kisan Sahay Yojana",
+   "facts": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 25000,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 25000,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/farmer-insurance": {
+   "hash": "67c5dfeb70a24644",
+   "name": "₹ 5 Lakh Insurance Cover To Farmers",
+   "facts": {
+    "sectors": [
+     "credit_insurance"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "insurance",
+    "max_amount_inr": 500000,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "credit_insurance"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "insurance",
+    "max_amount_inr": 500000,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/anky": {
+   "hash": "ed87f2ca9af80301",
+   "name": "Atma Nirbhar Krishi Yojana",
+   "facts": {
+    "sectors": [
+     "crops",
+     "farm_mechanization",
+     "other"
+    ],
+    "beneficiaries": [
+     "women",
+     "general_farmers"
+    ],
+    "scheme_type": "loan",
+    "max_amount_inr": 160000,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "crops",
+     "farm_mechanization",
+     "other"
+    ],
+    "beneficiaries": [
+     "women",
+     "general_farmers"
+    ],
+    "scheme_type": "loan",
+    "max_amount_inr": 160000,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/apds": {
+   "hash": "96112718347c9e9c",
+   "name": "Arun Pig Development Scheme",
+   "facts": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "women",
+     "small_marginal_farmers",
+     "farmer_groups"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 150000,
+    "subsidy_percent": 75.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "women",
+     "small_marginal_farmers",
+     "farmer_groups"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 150000,
+    "subsidy_percent": 75.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/ssegu10stw": {
+   "hash": "385ffe6b393c72c2",
+   "name": "Subsidy Scheme For Establishment Of Goat Unit (10+1) For Scheduled Tribe Women",
+   "facts": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "st",
+     "women"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 45000,
+    "subsidy_percent": 50.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "st",
+     "women"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 45000,
+    "subsidy_percent": 50.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/sse40rbudp": {
+   "hash": "4577f5bfa076f3a0",
+   "name": "Subsidy Scheme On Establishment Of 40 R.I.R. Birds Unit For Divyang People",
+   "facts": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "persons_with_disabilities",
+     "women"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 7200,
+    "subsidy_percent": 90.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "persons_with_disabilities",
+     "women"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 7200,
+    "subsidy_percent": 90.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/sspftws": {
+   "hash": "2f631b7d153ded19",
+   "name": "Stipend Scheme For Poultry Farming Training For Weaker Section",
+   "facts": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "women"
+    ],
+    "scheme_type": "training",
+    "max_amount_inr": 2000,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "women"
+    ],
+    "scheme_type": "training",
+    "max_amount_inr": 2000,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/naip": {
+   "hash": "b93b7e9ef387391a",
+   "name": "Nationwide Artificial Insemination Programme",
+   "facts": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [],
+    "scheme_type": "training",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [],
+    "scheme_type": "training",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/brfsy": {
+   "hash": "c5d8b17fce47f8b9",
+   "name": "Bihar Rajya Fasal Sahayata Yojna",
+   "facts": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 20000,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 20000,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/ssiemafsc": {
+   "hash": "f2a0fe8032a14a7f",
+   "name": "Scheme For Subsidy On Interest For Establishment Of 1 To 20 Milch Animal Farm For Scheduled Caste",
+   "facts": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "sc",
+     "small_marginal_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 12.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "sc",
+     "small_marginal_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 12.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/dsctawa": {
+   "hash": "5fea48156b07125e",
+   "name": "Development Support for Coffee in Traditional Areas: Water Augmentation",
+   "facts": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 250000,
+    "subsidy_percent": 40.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 250000,
+    "subsidy_percent": 40.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/facpwfrpfvcf": {
+   "hash": "85092b2272a9343c",
+   "name": "Financial Assistance for Construction/ Purchase of Wooden/ FRP Fishing Vessel (Canoe) for Fishermen",
+   "facts": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 80000,
+    "subsidy_percent": 50.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 80000,
+    "subsidy_percent": 50.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/fabwaf": {
+   "hash": "fd72ea562ab3757d",
+   "name": "Financial Assistance to Brackish Water Aquaculture Farms",
+   "facts": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "fishermen"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 200000,
+    "subsidy_percent": 50.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "fishermen"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 200000,
+    "subsidy_percent": 50.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/fasuccu": {
+   "hash": "1a327b05b96c2f6a",
+   "name": "Financial Assistance for Setting up Crab Culture Unit",
+   "facts": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "fishermen"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 150000,
+    "subsidy_percent": 25.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "fishermen"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 150000,
+    "subsidy_percent": 25.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/aith-atisis": {
+   "hash": "755a1d0536df2070",
+   "name": "\"Agricultural Income Tax Holiday\" under the \"Assam Tea Industries Special Incentives Scheme\"",
+   "facts": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "other",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "other",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/gspaa-dfwasaofbc": {
+   "hash": "7f886bde0c8dd9d5",
+   "name": "Grant of 50% Subsidy for the Purchase of Aquarium and Its Accessories under \"Development of Freshwater Aquaculture and Setting up of Aquarium, Ornamental Fish Breeding Centre\"",
+   "facts": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 50.0
+   },
+   "rejected": [
+    "max_amount_inr=3500"
+   ],
+   "raw": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 3500,
+    "subsidy_percent": 50.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/aipbo-faascdmf": {
+   "hash": "80292e96333817d6",
+   "name": "\"Annual Insurance Premium for Boat Owners\" under \"Financial Assistance for Availing Subsidy Components for the Development of Marine Fisheries\"",
+   "facts": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "fishermen"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 20000,
+    "subsidy_percent": 50.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "fishermen"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 20000,
+    "subsidy_percent": 50.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/cpis": {
+   "hash": "14447f709b4f83a0",
+   "name": "Coconut Palm Insurance Scheme",
+   "facts": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "insurance",
+    "max_amount_inr": 1750,
+    "subsidy_percent": 50.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "insurance",
+    "max_amount_inr": 1750,
+    "subsidy_percent": 50.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/cmmfbdsf-faascdmf": {
+   "hash": "798f8380400ab7d4",
+   "name": "\"Conversion/Modernisation of Mechanised Fishing Boats for Deep Sea Fishing\" under \"Financial Assistance for Availing Subsidy Components for the Development of Marine Fisheries\"",
+   "facts": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "fishermen"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 250000,
+    "subsidy_percent": 50.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "fishermen"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 250000,
+    "subsidy_percent": 50.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/msvymp": {
+   "hash": "e7ddc790ecf949fa",
+   "name": "Masala Shetra Vistar Yojana",
+   "facts": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 50000,
+    "subsidy_percent": 50.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 50000,
+    "subsidy_percent": 50.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/ifpisbtcdb": {
+   "hash": "e0c8e1c70249c735",
+   "name": "\"Integrated Farming for Productivity Improvement Scheme\" by the Coconut Development Board",
+   "facts": {
+    "sectors": [
+     "crops",
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 60000,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "crops",
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 60000,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/rrcgcdb": {
+   "hash": "1fd36962437a42cd",
+   "name": "Replanting & Rejuvenation of Coconut Garden\" by the Coconut Development Board",
+   "facts": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 32000,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 32000,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/pcds": {
+   "hash": "bdded21f2dc25c5e",
+   "name": "Plantation Crop Development Scheme",
+   "facts": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 50.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 50.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/fcds": {
+   "hash": "c6b0322c87b559bf",
+   "name": "Floriculture Development Scheme",
+   "facts": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 50.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 50.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/agfiscmpwa": {
+   "hash": "2ea80cb2fa648230",
+   "name": "Assistance to General Farmers for Installation of Submersible / Centrifugal Motor Pumpsets With Accessories",
+   "facts": {
+    "sectors": [
+     "irrigation_water"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 50000,
+    "subsidy_percent": 65.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "irrigation_water"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 50000,
+    "subsidy_percent": 65.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/bclptls": {
+   "hash": "10dcb3c1b967972e",
+   "name": "Bio Control Laboratory and Pesticides Testing Laboratory Scheme",
+   "facts": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "free_supply",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "free_supply",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/iteams": {
+   "hash": "5d819298e9273edc",
+   "name": "Integrated Technology Enabled Agriculture Management System Or iTEAMS",
+   "facts": {
+    "sectors": [
+     "crops",
+     "fisheries",
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "free_supply",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "crops",
+     "fisheries",
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "free_supply",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/iatc": {
+   "hash": "1fab8f657e1115d4",
+   "name": "Integrated Agriculture Training Centre Scheme",
+   "facts": {
+    "sectors": [
+     "skills_training"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "training",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "skills_training"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "training",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/beispgccpts": {
+   "hash": "08b4ca05f6c0ccb0",
+   "name": "\"Back Ended Investment Subsidy to Paddy Growers\" component of the \"Crop Production Technology\" scheme",
+   "facts": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 4000,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 4000,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/ipm": {
+   "hash": "64b9d690bb0a0f90",
+   "name": "Plant Protection including Integrated Pest Management Scheme",
+   "facts": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 50.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 50.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/fpktnk": {
+   "hash": "18c06acfd76c5533",
+   "name": "Farm Pond (Khet Talai) Nirman Karyakram",
+   "facts": {
+    "sectors": [
+     "irrigation_water"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 90000,
+    "subsidy_percent": 60.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "irrigation_water"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 90000,
+    "subsidy_percent": 60.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/wcdcls": {
+   "hash": "57a4396b4b8a4b9a",
+   "name": "Winter Cropping & Development of Cultivable Land Scheme",
+   "facts": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "free_supply",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "free_supply",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/dr": {
+   "hash": "608eae4455e86a3e",
+   "name": "Diggy",
+   "facts": {
+    "sectors": [
+     "irrigation_water",
+     "crops"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 340000,
+    "subsidy_percent": 85.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "irrigation_water",
+     "crops"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 340000,
+    "subsidy_percent": 85.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/mss": {
+   "hash": "b73aec49e52c6e7b",
+   "name": "Mini Sprinkler Sanyantr",
+   "facts": {
+    "sectors": [
+     "irrigation_water"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "women",
+     "small_marginal_farmers",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 75.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "irrigation_water"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "women",
+     "small_marginal_farmers",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 75.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/gh": {
+   "hash": "49fec59c7b37d0f3",
+   "name": "Green House",
+   "facts": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "small_marginal_farmers",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 70.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "small_marginal_farmers",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 70.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/cklpr": {
+   "hash": "87c2ded0d1835219",
+   "name": "Chhatraon Ke Liye Protsahan Rashi",
+   "facts": {
+    "sectors": [],
+    "beneficiaries": [
+     "women"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 40000,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [],
+    "beneficiaries": [
+     "women"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 40000,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/kky": {
+   "hash": "4f74df3fa5860c70",
+   "name": "Kisan Kaleva Yojana",
+   "facts": {
+    "sectors": [
+     "other"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 5,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "other"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 5,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/klpbs": {
+   "hash": "18537edc6741cf02",
+   "name": "Kam Lagat Pyaaj Bhandaran Sanrachna",
+   "facts": {
+    "sectors": [
+     "storage_processing_marketing"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 87500,
+    "subsidy_percent": 50.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "storage_processing_marketing"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 87500,
+    "subsidy_percent": 50.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/nfbks": {
+   "hash": "0ab30530994711de",
+   "name": "Naye Fal Bagicho Ki Sthapana",
+   "facts": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "small_marginal_farmers",
+     "general_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 40000,
+    "subsidy_percent": 40.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "small_marginal_farmers",
+     "general_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 40000,
+    "subsidy_percent": 40.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/apdccsscspscc": {
+   "hash": "d67bc10ec199fef6",
+   "name": "Assistance for Power Driven Chaff Cutter Scheme under Scheduled Castes Sub Plan (SC Category)",
+   "facts": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "sc"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 18000,
+    "subsidy_percent": 75.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "sc"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 18000,
+    "subsidy_percent": 75.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/mjpmsky": {
+   "hash": "03204e82cb602ac5",
+   "name": "Mahatma Jyotiba Phule Mandi shramik kalyaan yojana",
+   "facts": {
+    "sectors": [
+     "other"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 50000,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "other"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 50000,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/scdicmd": {
+   "hash": "47c874da881858da",
+   "name": "Scheme for Conservation and Development of Indigenous Cattle and Murrah Development",
+   "facts": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 30000,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 30000,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/sehtmdu": {
+   "hash": "ea652bb0de5fef2a",
+   "name": "Scheme for Establishment of Hi-Tech and Mini Dairy Units",
+   "facts": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "loan",
+    "max_amount_inr": 3750000,
+    "subsidy_percent": 75.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "loan",
+    "max_amount_inr": 3750000,
+    "subsidy_percent": 75.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/speoscelu": {
+   "hash": "8b57da96e773fd59",
+   "name": "Scheme for Providing Employment Opportunities to Scheduled Castes by Establishing Livestock Units",
+   "facts": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "sc"
+    ],
+    "scheme_type": "loan",
+    "max_amount_inr": 88200,
+    "subsidy_percent": 90.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "sc"
+    ],
+    "scheme_type": "loan",
+    "max_amount_inr": 88200,
+    "subsidy_percent": 90.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/speoselummapuy": {
+   "hash": "10a752356acdc542",
+   "name": "Scheme for Providing Employment Opportunities to Scheduled Castes by Establishing Livestock Units under Mukhya Mantri Antyodaya Parivaar Utthan Yojana",
+   "facts": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "sc"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 88200,
+    "subsidy_percent": 90.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "sc"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 88200,
+    "subsidy_percent": 90.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/sebpu": {
+   "hash": "fe30d3906ec4c6cd",
+   "name": "Scheme for Establishment of Backyard Poultry Units",
+   "facts": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "small_marginal_farmers",
+     "general_farmers"
+    ],
+    "scheme_type": "free_supply",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "small_marginal_farmers",
+     "general_farmers"
+    ],
+    "scheme_type": "free_supply",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/jrfry": {
+   "hash": "18d0be3c5810e449",
+   "name": "Jharkhand Rajya Fasal Rahat Yojana",
+   "facts": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "women",
+     "small_marginal_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   },
+   "rejected": [
+    "max_amount_inr=20000"
+   ],
+   "raw": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "women",
+     "small_marginal_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 20000,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/bdy": {
+   "hash": "75d1ddedb7068655",
+   "name": "Bhraman - Darshan Yojana",
+   "facts": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "fishermen"
+    ],
+    "scheme_type": "training",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "fishermen"
+    ],
+    "scheme_type": "training",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/pofacs": {
+   "hash": "26744c3098ed1330",
+   "name": "Production of Foundation and Certified Seeds",
+   "facts": {
+    "sectors": [
+     "seeds_inputs"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 1000,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "seeds_inputs"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 1000,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/vcfrsk": {
+   "hash": "a7a5bfdea51a36d3",
+   "name": "Visit of Contract Farming Farmers to the Research Stations in Karnataka",
+   "facts": {
+    "sectors": [
+     "crops",
+     "other"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 112500,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "crops",
+     "other"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 112500,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/tfppt": {
+   "hash": "19cc9184dedb9c0c",
+   "name": "Training of Farmers on Pulses Production Technologies",
+   "facts": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "training",
+    "max_amount_inr": 15000,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "training",
+    "max_amount_inr": 15000,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/dorpo": {
+   "hash": "a1bed5cf67889f34",
+   "name": "Distribution of Rhizobium Packets-Oilseeds",
+   "facts": {
+    "sectors": [
+     "seeds_inputs"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 100,
+    "subsidy_percent": 50.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "seeds_inputs"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 100,
+    "subsidy_percent": 50.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/domafoc": {
+   "hash": "a4128d152c0bf2b3",
+   "name": "Distribution of Minikits At Free of Cost",
+   "facts": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/mnny": {
+   "hash": "848b516dab63b2be",
+   "name": "Mukhyamantri Nijee Nalkup Yojana",
+   "facts": {
+    "sectors": [
+     "irrigation_water"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "small_marginal_farmers",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 30000,
+    "subsidy_percent": 80.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "irrigation_water"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "small_marginal_farmers",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 30000,
+    "subsidy_percent": 80.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/mbykvy": {
+   "hash": "b9f0bac57d14aae6",
+   "name": "Mukhyamantri Bagwani Mission: Kela Vikas Yojana",
+   "facts": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "women",
+     "general_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 46875,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "women",
+     "general_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 46875,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/mbypvy": {
+   "hash": "c23154e84a90ed14",
+   "name": "Mukhyamantri Bagwani Mission: Papita Vikas Yojana",
+   "facts": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "women",
+     "general_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 33750,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "women",
+     "general_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 33750,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/fvy": {
+   "hash": "56c68aea127521bd",
+   "name": "Phool Vikash Yojana",
+   "facts": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 50.0
+   },
+   "rejected": [
+    "max_amount_inr=320000"
+   ],
+   "raw": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 320000,
+    "subsidy_percent": 50.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/mbyb": {
+   "hash": "7a1ae7e0f206029f",
+   "name": "Makhana Beej Vitaran",
+   "facts": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "women",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 75.0
+   },
+   "rejected": [
+    "max_amount_inr=573750"
+   ],
+   "raw": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "women",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 573750,
+    "subsidy_percent": 75.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/cvyb": {
+   "hash": "ebfd863517f8ea20",
+   "name": "Chai Vikas Yojana",
+   "facts": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "women",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 750000,
+    "subsidy_percent": 75.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "women",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 750000,
+    "subsidy_percent": 75.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/ksyg": {
+   "hash": "166c00ccaad0ef36",
+   "name": "Kisan Suryoday Yojana (KSY)",
+   "facts": {
+    "sectors": [
+     "irrigation_water"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "other",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "irrigation_water"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "other",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/cogfgs": {
+   "hash": "91eaa6b9c6fcdbb3",
+   "name": "Construction of Godown for Grain Storage",
+   "facts": {
+    "sectors": [
+     "storage_processing_marketing"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "other",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "storage_processing_marketing"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "other",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/sfsomgosb": {
+   "hash": "4debd2a17ff82da7",
+   "name": "Scheme for Supply of Male Goat on Subsidy Basis",
+   "facts": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 7500,
+    "subsidy_percent": 75.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 7500,
+    "subsidy_percent": 75.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/aabssobpmbos": {
+   "hash": "7e8338d444dec1eb",
+   "name": "Advanced Animal Breeding Scheme (Supply of Breedable Pedigree Murrah Bull on Subsidy)",
+   "facts": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 62000,
+    "subsidy_percent": 75.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 62000,
+    "subsidy_percent": 75.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/ksyj": {
+   "hash": "ca2e8d5fb141fa76",
+   "name": "Kisan Samriddhi Yojana Jharkhand",
+   "facts": {
+    "sectors": [
+     "irrigation_water",
+     "other"
+    ],
+    "beneficiaries": [
+     "farmer_groups",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 90.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "irrigation_water",
+     "other"
+    ],
+    "beneficiaries": [
+     "farmer_groups",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 90.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/caicoloabfabfa": {
+   "hash": "e8bb7c30168a9f02",
+   "name": "Compensation Amount Towards Cattle Injury Caused by Forest Animals",
+   "facts": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "insurance",
+    "max_amount_inr": 100000,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "insurance",
+    "max_amount_inr": 100000,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/ppsj": {
+   "hash": "787fc7ac6516f485",
+   "name": "Paddy Procurement Scheme Jharkhand",
+   "facts": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "small_marginal_farmers",
+     "general_farmers"
+    ],
+    "scheme_type": "free_supply",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   },
+   "rejected": [
+    "max_amount_inr=128000"
+   ],
+   "raw": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "small_marginal_farmers",
+     "general_farmers"
+    ],
+    "scheme_type": "free_supply",
+    "max_amount_inr": 128000,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/ksas": {
+   "hash": "250e721497518f72",
+   "name": "Kharmore Sonchidia Award Scheme",
+   "facts": {
+    "sectors": [
+     "forestry"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 10000,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "forestry"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 10000,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/rpcs": {
+   "hash": "08453099a0e4fd7c",
+   "name": "Rearing Pond Construction Scheme",
+   "facts": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "fishermen"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 400000,
+    "subsidy_percent": 80.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "fishermen"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 400000,
+    "subsidy_percent": 80.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/pmsch": {
+   "hash": "c4057f851ecbc91b",
+   "name": "Pashudhan Mitra Scheme",
+   "facts": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [],
+    "scheme_type": "other",
+    "max_amount_inr": 1500,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [],
+    "scheme_type": "other",
+    "max_amount_inr": 1500,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/wfafcp": {
+   "hash": "4d59bbe99673b4f4",
+   "name": "Wire Fencing Around the Farm for Crop Protection",
+   "facts": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 200,
+    "subsidy_percent": 50.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 200,
+    "subsidy_percent": 50.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/afphfe": {
+   "hash": "061ecebedea0686c",
+   "name": "Assistance to Farmers to Purchase Heavy Farm Equipment (Tractor)",
+   "facts": {
+    "sectors": [
+     "farm_mechanization"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 60000,
+    "subsidy_percent": 25.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "farm_mechanization"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 60000,
+    "subsidy_percent": 25.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/cdsg": {
+   "hash": "268d6833eb60568e",
+   "name": "Coconut Development Scheme",
+   "facts": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 37500,
+    "subsidy_percent": 75.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 37500,
+    "subsidy_percent": 75.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/iaifcpb": {
+   "hash": "83b2783c3ee0c61e",
+   "name": "Incentive to Owners of A.I. Born Female Calf through Pure Breeding in Indigenous Cow Across the State",
+   "facts": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 3000,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 3000,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/bpuk": {
+   "hash": "91779cc6593af944",
+   "name": "Bakri Palan Yojana",
+   "facts": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 70000,
+    "subsidy_percent": 90.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 70000,
+    "subsidy_percent": 90.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/ciad": {
+   "hash": "d0c5d4b61b512317",
+   "name": "Compensation in Animal Death",
+   "facts": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [],
+    "scheme_type": "insurance",
+    "max_amount_inr": 37500,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [],
+    "scheme_type": "insurance",
+    "max_amount_inr": 37500,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/sofmg": {
+   "hash": "204cb5c54e8fd9e2",
+   "name": "Supply of Fodder Minikit",
+   "facts": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "general_farmers"
+    ],
+    "scheme_type": "free_supply",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "general_farmers"
+    ],
+    "scheme_type": "free_supply",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/afcgwtb": {
+   "hash": "6a980d46387cfb18",
+   "name": "Assistance for Cattleshed, Gaman, Water Tank and Bucket",
+   "facts": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "sc"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 30000,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "sc"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 30000,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/sskpf": {
+   "hash": "dd3c9eb0a5618979",
+   "name": "Subsidy Scheme on Establishment of 25 R.I.R./Kadaknath & 1000 Broiler Bird’s Unit and Stipend for Poultry Farming Training for Scheduled Tribes People of the State",
+   "facts": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "st"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 815000,
+    "subsidy_percent": 90.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "st"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 815000,
+    "subsidy_percent": 90.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/acfapst": {
+   "hash": "f8af9f6484439b07",
+   "name": "Assistance of Concentrate Feed After Parturition (Scheduled Tribe Category)",
+   "facts": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "st"
+    ],
+    "scheme_type": "free_supply",
+    "max_amount_inr": null,
+    "subsidy_percent": 100.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "st"
+    ],
+    "scheme_type": "free_supply",
+    "max_amount_inr": null,
+    "subsidy_percent": 100.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/acfpasc": {
+   "hash": "c250846798764e9e",
+   "name": "Assistance of Concentrate Feed for Pregnant Animals (Scheduled Caste Category)",
+   "facts": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "sc"
+    ],
+    "scheme_type": "free_supply",
+    "max_amount_inr": null,
+    "subsidy_percent": 100.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "sc"
+    ],
+    "scheme_type": "free_supply",
+    "max_amount_inr": null,
+    "subsidy_percent": 100.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/fafiskc": {
+   "hash": "e94c21ef4da2c90c",
+   "name": "COP-34 Financial Assistance to Farmer for Interest Subvention (Kishan Credit Card Interest Asst.)",
+   "facts": {
+    "sectors": [
+     "credit_insurance"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 300000,
+    "subsidy_percent": 4.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "credit_insurance"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 300000,
+    "subsidy_percent": 4.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/anmpy": {
+   "hash": "8d46c0c9f424ecfc",
+   "name": "Atma Nirbhar Matsya Palan Yojana",
+   "facts": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "st",
+     "farmer_groups"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 45.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "st",
+     "farmer_groups"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 45.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/pmmsycrmhr": {
+   "hash": "d339553c4b401b15",
+   "name": "PMMSY: Construction of Fish Retail Markets including Ornamental Fish/Aquarium Markets - Haryana",
+   "facts": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "sc",
+     "women",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 10000000,
+    "subsidy_percent": 60.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "sc",
+     "women",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 10000000,
+    "subsidy_percent": 60.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/cwibhr": {
+   "hash": "c9caabff113ea33a",
+   "name": "PMMSY: Cycle with Ice Boxes-Haryana",
+   "facts": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "sc",
+     "women",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 60.0
+   },
+   "rejected": [
+    "max_amount_inr=10000"
+   ],
+   "raw": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "sc",
+     "women",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 10000,
+    "subsidy_percent": 60.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/cnrphr": {
+   "hash": "5d440551f8ade8af",
+   "name": "PMMSY: Construction of New Rearing ponds - Haryana",
+   "facts": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "sc",
+     "women"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 700000,
+    "subsidy_percent": 60.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "sc",
+     "women"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 700000,
+    "subsidy_percent": 60.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/twibierfv": {
+   "hash": "406545f1e25082d2",
+   "name": "Pradhan Mantri Matsya Sampada Yojana: Three Wheeler with Ice Box Including E-rickshaws for Fish Vending - Haryana",
+   "facts": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "women",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 300000,
+    "subsidy_percent": 60.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "women",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 300000,
+    "subsidy_percent": 60.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/pplcnpsaahr": {
+   "hash": "08e7828a4052ae65",
+   "name": "PMMSY: Provision of Polythene lining for the Construction of New ponds for Saline/Alkaline area-Haryana",
+   "facts": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 25.0
+   },
+   "rejected": [
+    "max_amount_inr=200000"
+   ],
+   "raw": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 200000,
+    "subsidy_percent": 25.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/pmmsyesrguj": {
+   "hash": "026bd32a75468595",
+   "name": "Pradhan Mantri Matsya Sampada Yojana (PMMSY-Inland): Establishment of Small RAS Culture System Gujarat",
+   "facts": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "women",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 750000,
+    "subsidy_percent": 60.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "women",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 750000,
+    "subsidy_percent": 60.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/pmmsyenfwhguj": {
+   "hash": "b67f73c028b3aef7",
+   "name": "Pradhan Mantri Matsya Sampada Yojana (PMMSY-Inland): Establishment of New Fresh Water Fin Fish Hatchery - Gujarat",
+   "facts": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "women",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 3000000,
+    "subsidy_percent": 60.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "women",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 3000000,
+    "subsidy_percent": 60.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/stisrr": {
+   "hash": "ee278972f5a81ef6",
+   "name": "Scheme to Increase Seed Replacement Rate (SRR)",
+   "facts": {
+    "sectors": [
+     "seeds_inputs"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "free_supply",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "seeds_inputs"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "free_supply",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/sostupm-atisis": {
+   "hash": "d6229e0558fc8a27",
+   "name": "\"Subsidy for Orthodox & Speciality Tea Unit for Plant & Machinery\" under the \"Assam Tea Industries Special Incentives Scheme\"",
+   "facts": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 3000000,
+    "subsidy_percent": 25.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 3000000,
+    "subsidy_percent": 25.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/pofusop": {
+   "hash": "b0f2129c677c0c2a",
+   "name": "Promotion of Organic Farming under State Organic Policy",
+   "facts": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 5000,
+    "subsidy_percent": 75.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 5000,
+    "subsidy_percent": 75.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/afmtptfm": {
+   "hash": "db7ff19ce44357ad",
+   "name": "Assistance to Farmers for Mini Tractor and Power Tiller in Farm Mechanization Program",
+   "facts": {
+    "sectors": [
+     "farm_mechanization"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 60000,
+    "subsidy_percent": 50.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "farm_mechanization"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 60000,
+    "subsidy_percent": 50.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/ascftsctguj": {
+   "hash": "6e960c14149f57ff",
+   "name": "Assistance to Scheduled Castes for Fisheries: Training of Scheduled Caste trainees Gujarat",
+   "facts": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "sc"
+    ],
+    "scheme_type": "training",
+    "max_amount_inr": 1250,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "sc"
+    ],
+    "scheme_type": "training",
+    "max_amount_inr": 1250,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/nmoepmicio": {
+   "hash": "c924831d47a5f406",
+   "name": "National Mission on Edible Oil–Oil Palm: Maintenance and Input Cost for Intercropping in Oilpalm",
+   "facts": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   },
+   "rejected": [
+    "max_amount_inr=42000"
+   ],
+   "raw": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 42000,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/pmmsyeoscguj": {
+   "hash": "080f66c28e64cc57",
+   "name": "PMMSY: Establishment of open Sea cages (100-120)m3 vol. - Gujarat",
+   "facts": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "women",
+     "sc",
+     "st",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 300000,
+    "subsidy_percent": 60.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "women",
+     "sc",
+     "st",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 300000,
+    "subsidy_percent": 60.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/pmmsymcsipguj": {
+   "hash": "57ed05eb3ac74d57",
+   "name": "PMMSY : Modernization of Cold storage /Ice Plant - Gujarat",
+   "facts": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "women",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 3000000,
+    "subsidy_percent": 60.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "women",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 3000000,
+    "subsidy_percent": 60.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/shc": {
+   "hash": "adb2cb39247206c6",
+   "name": "Soil Health Card Scheme - Uttarakhand",
+   "facts": {
+    "sectors": [
+     "crops",
+     "seeds_inputs"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "free_supply",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "crops",
+     "seeds_inputs"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "free_supply",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/pmmsyebtmfvguj": {
+   "hash": "45414eac875ce3b2",
+   "name": "PMMSY: Establishment of Bio-toilets in mechanised fishing vessels - Gujarat",
+   "facts": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "women",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 30000,
+    "subsidy_percent": 60.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "women",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 30000,
+    "subsidy_percent": 60.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/f-ss": {
+   "hash": "853f7c63405f0eff",
+   "name": "Kisan-Vaigyanik Sangoshthi",
+   "facts": {
+    "sectors": [
+     "dairy_livestock",
+     "crops",
+     "other"
+    ],
+    "beneficiaries": [
+     "youth",
+     "general_farmers",
+     "farmer_groups"
+    ],
+    "scheme_type": "training",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "dairy_livestock",
+     "crops",
+     "other"
+    ],
+    "beneficiaries": [
+     "youth",
+     "general_farmers",
+     "farmer_groups"
+    ],
+    "scheme_type": "training",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/cfllcbwa": {
+   "hash": "e664a49764c4cc63",
+   "name": "Compensation for Livestock Loss Caused by Wild Animals",
+   "facts": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [],
+    "scheme_type": "insurance",
+    "max_amount_inr": 30000,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [],
+    "scheme_type": "insurance",
+    "max_amount_inr": 30000,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/mmdpp": {
+   "hash": "4a087a4c43988464",
+   "name": "Mukhyamantri Dairy Plus Programme (Provision of 02 Murrah Buffaloes on Subsidy)",
+   "facts": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 75.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 75.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/dbaky": {
+   "hash": "eac322df694ee4aa",
+   "name": "Dr. Bhimrao Ambedkar Kamdhenu Yojana",
+   "facts": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "general_farmers"
+    ],
+    "scheme_type": "loan",
+    "max_amount_inr": 4200000,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "general_farmers"
+    ],
+    "scheme_type": "loan",
+    "max_amount_inr": 4200000,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/gspevcsg": {
+   "hash": "00ffea2c4e5f7f5a",
+   "name": "Grant of Subsidy for Purchase of 'Electric Vehicles' to Consumers in State of Goa",
+   "facts": {
+    "sectors": [
+     "other"
+    ],
+    "beneficiaries": [],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 300000,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "other"
+    ],
+    "beneficiaries": [],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 300000,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/fdd": {
+   "hash": "a1dae24298763aaa",
+   "name": "Flower Development (Demonstration)",
+   "facts": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 3000,
+    "subsidy_percent": 75.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 3000,
+    "subsidy_percent": 75.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/sdpuk": {
+   "hash": "03f3e3779f666d8e",
+   "name": "Skill Development Programme- Uttarakhand",
+   "facts": {
+    "sectors": [
+     "skills_training"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "training",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "skills_training"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "training",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/wbcism": {
+   "hash": "419fe6a0e7bfb04e",
+   "name": "Weather Based Crop Insurance Scheme",
+   "facts": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "insurance",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "insurance",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/as-smp": {
+   "hash": "6483814d11ef5569",
+   "name": "Annapurna Scheme: Seed Multiplication Programme",
+   "facts": {
+    "sectors": [
+     "seeds_inputs",
+     "crops"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "small_marginal_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 75.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "seeds_inputs",
+     "crops"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "small_marginal_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 75.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/sfppcchc": {
+   "hash": "d54fd9254fbabfec",
+   "name": "Scheme for Promotion of Protected Cultivation of Commercial Horticultural Crops",
+   "facts": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 50.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 50.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/ivdp": {
+   "hash": "5c8a1c03ecfd86b4",
+   "name": "Integrated Vegetable Development Program",
+   "facts": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 2250,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 2250,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/ggy-goa": {
+   "hash": "4ffbd3bd669503df",
+   "name": "Gomantak Govsamvardhan Yojana",
+   "facts": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 80,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 80,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/sephp": {
+   "hash": "1532a7603afcff45",
+   "name": "Simplification of Sale Process of Herbal Products - Herbal Research and Development Institute, Uttarakhand",
+   "facts": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "other",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "other",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/capmgnrega": {
+   "hash": "736c7f24a338678b",
+   "name": "Cultivation of Aromatic Plants under MGNREGA - Centre for Aromatic Plants",
+   "facts": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "free_supply",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "free_supply",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/bk": {
+   "hash": "555ccf3255864939",
+   "name": "Bee Keeping",
+   "facts": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 2000,
+    "subsidy_percent": 40.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 2000,
+    "subsidy_percent": 40.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/stscss": {
+   "hash": "1c236c47fda11f4b",
+   "name": "Scheduled Tribe/Scheduled Caste Subplan",
+   "facts": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 510000,
+    "subsidy_percent": 60.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 510000,
+    "subsidy_percent": 60.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/ssrppes": {
+   "hash": "3362c699da90cca7",
+   "name": "Sugarcane Seed Replacement Programme / Production Enhancement Scheme",
+   "facts": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 10000,
+    "subsidy_percent": 50.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 10000,
+    "subsidy_percent": 50.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/sfpk": {
+   "hash": "61af2bb04fc1d767",
+   "name": "Sthaniya Fasal Protsahan Karyakram",
+   "facts": {
+    "sectors": [
+     "crops",
+     "seeds_inputs"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 100.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "crops",
+     "seeds_inputs"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 100.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/ahsmfuk": {
+   "hash": "9d83f17c11d5af97",
+   "name": "Animal Husbandry: Assistance to Small and Marginal Farmers",
+   "facts": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "small_marginal_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 37500,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "small_marginal_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 37500,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/fsf": {
+   "hash": "307a8ca25f95a949",
+   "name": "Mushroom Production",
+   "facts": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 2000000,
+    "subsidy_percent": 40.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 2000000,
+    "subsidy_percent": 40.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/sfguk": {
+   "hash": "a6d70e801ca26d27",
+   "name": "Scheme for Fencing in Gardens",
+   "facts": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 100000,
+    "subsidy_percent": 50.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 100000,
+    "subsidy_percent": 50.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/ifspiftfcguj": {
+   "hash": "94ea040893166ad8",
+   "name": "To Increase Fish Seed Production and Inland Fisheries Resources in Tribal Areas: Fish Cage Culture - Gujarat",
+   "facts": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "st"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 180000,
+    "subsidy_percent": 60.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "st"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 180000,
+    "subsidy_percent": 60.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/pfspfsrwguj": {
+   "hash": "3741bfe012cfafde",
+   "name": "To Increase Fish Seed Production and Inland Fisheries Resources in Tribal Areas: Fish Seed Rearing by Women - Gujarat",
+   "facts": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "st",
+     "women"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 90,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "st",
+     "women"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 90,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/aobofpk": {
+   "hash": "f5333b113b4ee815",
+   "name": "Assistance to OBM Boat Owner Fishermen on Purchase of Kerosene/Petrol",
+   "facts": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "fishermen"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 50,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "fishermen"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 50,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/maws": {
+   "hash": "5bb82d28729e8e27",
+   "name": "Meghalaya Agriculture Warehouse Scheme",
+   "facts": {
+    "sectors": [
+     "storage_processing_marketing"
+    ],
+    "beneficiaries": [],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 75.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "storage_processing_marketing"
+    ],
+    "beneficiaries": [],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 75.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/focuss": {
+   "hash": "1f579e444cf21a4e",
+   "name": "FOCUS Scheme (Farmers Collectivization For Upscaling Production and Marketing System)",
+   "facts": {
+    "sectors": [
+     "other"
+    ],
+    "beneficiaries": [
+     "farmer_groups"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 100000,
+    "subsidy_percent": 80.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "other"
+    ],
+    "beneficiaries": [
+     "farmer_groups"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 100000,
+    "subsidy_percent": 80.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/cwsdi": {
+   "hash": "6d946679c0a45c9c",
+   "name": "Construction of Water Storage Tanks for Drip Irrigation",
+   "facts": {
+    "sectors": [
+     "irrigation_water",
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 75000,
+    "subsidy_percent": 75.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "irrigation_water",
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 75000,
+    "subsidy_percent": 75.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/apnfuscst": {
+   "hash": "5bc7b8b1fd637fe8",
+   "name": "Assistance to Farmers in Purchasing Nano Fertilizers Under the Agricultural Assistance Program for Farmers Other than Scheduled Castes and Scheduled Tribes",
+   "facts": {
+    "sectors": [
+     "seeds_inputs"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 750,
+    "subsidy_percent": 50.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "seeds_inputs"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 750,
+    "subsidy_percent": 50.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/scsp-ewscf": {
+   "hash": "34d2cd3a00afa46d",
+   "name": "Scheduled Caste Sub Plan (SCSP): Electrification of Wells of Scheduled Caste Farmers",
+   "facts": {
+    "sectors": [
+     "irrigation_water"
+    ],
+    "beneficiaries": [
+     "sc"
+    ],
+    "scheme_type": "free_supply",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "irrigation_water"
+    ],
+    "beneficiaries": [
+     "sc"
+    ],
+    "scheme_type": "free_supply",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/ngra": {
+   "hash": "0590ec4b8e9b6fea",
+   "name": "National Gopal Ratna Award",
+   "facts": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "other",
+    "max_amount_inr": 500000,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "other",
+    "max_amount_inr": 500000,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/cdpnerwa": {
+   "hash": "ee7414f7af3855de",
+   "name": "Coffee Development Programme in North Eastern Region: Water Augmentation",
+   "facts": {
+    "sectors": [
+     "irrigation_water"
+    ],
+    "beneficiaries": [
+     "st"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 125000,
+    "subsidy_percent": 75.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "irrigation_water"
+    ],
+    "beneficiaries": [
+     "st"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 125000,
+    "subsidy_percent": 75.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/isfepqiisaradoceoplcrnp": {
+   "hash": "e8677e5230e0e5ac",
+   "name": "Integrated Scheme for Export Promotion & Quality Improvement in Spices and Research and Development of Cardamom: Export Oriented Production:Large Cardamom Replanting/New planting (Ha)",
+   "facts": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "sc",
+     "small_marginal_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 75000,
+    "subsidy_percent": 75.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "sc",
+     "small_marginal_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 75000,
+    "subsidy_percent": 75.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/marvs": {
+   "hash": "43e2d44a872036db",
+   "name": "Meghalaya Agriculture Response Vehicle Scheme",
+   "facts": {
+    "sectors": [
+     "fisheries",
+     "other"
+    ],
+    "beneficiaries": [
+     "youth",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 50.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "fisheries",
+     "other"
+    ],
+    "beneficiaries": [
+     "youth",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 50.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/icroaip": {
+   "hash": "5ab0c12236140bab",
+   "name": "ICRO Amrit Internship Programme",
+   "facts": {
+    "sectors": [
+     "other"
+    ],
+    "beneficiaries": [
+     "youth"
+    ],
+    "scheme_type": "training",
+    "max_amount_inr": 6000,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "other"
+    ],
+    "beneficiaries": [
+     "youth"
+    ],
+    "scheme_type": "training",
+    "max_amount_inr": 6000,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/isfepqiisar": {
+   "hash": "6a90d56a1ba9d3c2",
+   "name": "Integrated Scheme for Export Promotion & Quality Improvement in Spices and Research and Development of Cardamom:Large cardamom Irrigation Land Development : Irrigation / water storage structures(nos)",
+   "facts": {
+    "sectors": [
+     "irrigation_water"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 45000,
+    "subsidy_percent": 75.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "irrigation_water"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 45000,
+    "subsidy_percent": 75.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/ssdu": {
+   "hash": "a4bb377eb7e48ca9",
+   "name": "Establishment Of Small Scale Dairy Unit (SSDU)",
+   "facts": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 600000,
+    "subsidy_percent": 75.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 600000,
+    "subsidy_percent": 75.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/poesoisincoltha": {
+   "hash": "60f281f9a71486be",
+   "name": "Promotion of Exportable surplus of identified spices in NE: Cultivation of Lakadong turmeric (Ha)",
+   "facts": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 30000,
+    "subsidy_percent": 50.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 30000,
+    "subsidy_percent": 50.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/acandabc": {
+   "hash": "0427da667619d9dc",
+   "name": "Agri-Clinics And Agri-Business Centres Scheme",
+   "facts": {
+    "sectors": [
+     "other"
+    ],
+    "beneficiaries": [
+     "women",
+     "sc",
+     "st",
+     "general_farmers"
+    ],
+    "scheme_type": "training",
+    "max_amount_inr": 10000000,
+    "subsidy_percent": 44.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "other"
+    ],
+    "beneficiaries": [
+     "women",
+     "sc",
+     "st",
+     "general_farmers"
+    ],
+    "scheme_type": "training",
+    "max_amount_inr": 10000000,
+    "subsidy_percent": 44.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/slsmf": {
+   "hash": "ddf054fd3145b7b1",
+   "name": "Scheme for Loan and Subsidy for Manure and Fertilizer-DNH&DD",
+   "facts": {
+    "sectors": [
+     "seeds_inputs"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "small_marginal_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 2000,
+    "subsidy_percent": 40.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "seeds_inputs"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "small_marginal_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 2000,
+    "subsidy_percent": 40.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/nmnf": {
+   "hash": "180d5e1163a4771a",
+   "name": "National Mission on Natural Farming",
+   "facts": {
+    "sectors": [
+     "crops",
+     "dairy_livestock",
+     "other"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 15000,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "crops",
+     "dairy_livestock",
+     "other"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 15000,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/isfepqiisaradocrssoss": {
+   "hash": "72428696925e36c8",
+   "name": "Integrated Scheme for Export Promotion & Quality Improvement in Spices and Research and Development of Cardamom: Reintroduced subcomponents:Supply of Silpaulin Sheets (nos)",
+   "facts": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 3000,
+    "subsidy_percent": 75.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 3000,
+    "subsidy_percent": 75.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/isfepqisaradocnsffreishfit": {
+   "hash": "0297eb238327c3c9",
+   "name": "Integrated Scheme for Export Promotion & Quality Improvement in Spices and Research and Development of Cardamom: New Subcomponents:FRESH-IT (Farmer’s Research & Enterprise in Spice Holdings for Innovative Technology)",
+   "facts": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [],
+    "scheme_type": "grant",
+    "max_amount_inr": 750000,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [],
+    "scheme_type": "grant",
+    "max_amount_inr": 750000,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/isfepqisaradocnswbisfsc": {
+   "hash": "7dcdc1c129983abe",
+   "name": "Integrated Scheme for Export Promotion & Quality Improvement in Spices and Research and Development of Cardamom: New Subcomponents:Weather Based Insurance Scheme for small cardamom",
+   "facts": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "small_marginal_farmers"
+    ],
+    "scheme_type": "insurance",
+    "max_amount_inr": 16040,
+    "subsidy_percent": 75.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "small_marginal_farmers"
+    ],
+    "scheme_type": "insurance",
+    "max_amount_inr": 16040,
+    "subsidy_percent": 75.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/ispimsfsc": {
+   "hash": "1afb598a3f39e6f3",
+   "name": "Implementation of Scheme for Providing Implements/Machinery on Subsidy to the Farmers of Scheduled Caste Category (SB-89)",
+   "facts": {
+    "sectors": [
+     "farm_mechanization"
+    ],
+    "beneficiaries": [
+     "sc"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "farm_mechanization"
+    ],
+    "beneficiaries": [
+     "sc"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/iaris": {
+   "hash": "1fe61d897c6f5cec",
+   "name": "Indian Agricultural Research Institute - Scholarship",
+   "facts": {
+    "sectors": [],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "persons_with_disabilities",
+     "general_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 10500,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "persons_with_disabilities",
+     "general_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 10500,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/feed-the-seed": {
+   "hash": "349eee245fb82f9f",
+   "name": "Feed The Seed",
+   "facts": {
+    "sectors": [
+     "seeds_inputs",
+     "crops"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "free_supply",
+    "max_amount_inr": null,
+    "subsidy_percent": 75.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "seeds_inputs",
+     "crops"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "free_supply",
+    "max_amount_inr": null,
+    "subsidy_percent": 75.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/kalia": {
+   "hash": "4915f86c58b322c9",
+   "name": "Krushak Assistance For Livelihood And Income Augmentation",
+   "facts": {
+    "sectors": [
+     "dairy_livestock",
+     "fisheries",
+     "crops"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "small_marginal_farmers",
+     "general_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 12500,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "dairy_livestock",
+     "fisheries",
+     "crops"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "small_marginal_farmers",
+     "general_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 12500,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/kvdgssy": {
+   "hash": "074e65f74b7c0d55",
+   "name": "Karma Veer Dadasaheb Gaikwad Sabalikaran & Swabhiman Yojana",
+   "facts": {
+    "sectors": [
+     "irrigation_water",
+     "crops"
+    ],
+    "beneficiaries": [
+     "sc"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 50.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "irrigation_water",
+     "crops"
+    ],
+    "beneficiaries": [
+     "sc"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 50.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/cmkry": {
+   "hash": "4f11d08854463ef2",
+   "name": "Chief Minister's Krishi Rinn Yojana",
+   "facts": {
+    "sectors": [
+     "credit_insurance"
+    ],
+    "beneficiaries": [
+     "small_marginal_farmers",
+     "general_farmers"
+    ],
+    "scheme_type": "loan",
+    "max_amount_inr": 300000,
+    "subsidy_percent": 4.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "credit_insurance"
+    ],
+    "beneficiaries": [
+     "small_marginal_farmers",
+     "general_farmers"
+    ],
+    "scheme_type": "loan",
+    "max_amount_inr": 300000,
+    "subsidy_percent": 4.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/cm-sky": {
+   "hash": "360d71888dd986bb",
+   "name": "Chief Minister’s Shasakt Kisan Yojana",
+   "facts": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "small_marginal_farmers",
+     "women",
+     "general_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 100000,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "small_marginal_farmers",
+     "women",
+     "general_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 100000,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/gny": {
+   "hash": "1793e1873439474b",
+   "name": "Godhan Nyay Yojana",
+   "facts": {
+    "sectors": [
+     "dairy_livestock",
+     "crops",
+     "other"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "dairy_livestock",
+     "crops",
+     "other"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/mtc": {
+   "hash": "cd8cfccc619aefe3",
+   "name": "Motorisation Of Traditional Crafts",
+   "facts": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "fishermen"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 60.0
+   },
+   "rejected": [
+    "max_amount_inr=84000"
+   ],
+   "raw": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "fishermen"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 84000,
+    "subsidy_percent": 60.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/lsmfdfbp": {
+   "hash": "38098ad438f8f5a0",
+   "name": "Livelihood Support To Marine Fishermen During Fishing Ban Period",
+   "facts": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "fishermen"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 15000,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "fishermen"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 15000,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/omps": {
+   "hash": "c8dfa9c41a584b0a",
+   "name": "Opening And Maintenance Of Public School (Vidya Niketan) For Vimukta Jatis And Nomadic Tribes",
+   "facts": {
+    "sectors": [],
+    "beneficiaries": [
+     "youth"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 1450,
+    "subsidy_percent": 100.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [],
+    "beneficiaries": [
+     "youth"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 1450,
+    "subsidy_percent": 100.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/hkpy": {
+   "hash": "fb743cef3504f422",
+   "name": "Him Kukkut Palan Yojna",
+   "facts": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 60.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 60.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/pmksypdmc": {
+   "hash": "01ee62165ff7f35a",
+   "name": "Pradhan Mantri Krishi Sinchayee Yojana: Per Drop More Crop",
+   "facts": {
+    "sectors": [
+     "irrigation_water"
+    ],
+    "beneficiaries": [
+     "small_marginal_farmers",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 55.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "irrigation_water"
+    ],
+    "beneficiaries": [
+     "small_marginal_farmers",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 55.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/piatibft": {
+   "hash": "e72d24e730ec9bae",
+   "name": "Promotion Of Intensive Aquaculture Through Introduction Of Bio-floc Technology During The Year 2021-22",
+   "facts": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "women",
+     "youth",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 60.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "women",
+     "youth",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 60.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/agr2fmsfotscst": {
+   "hash": "dcfc6ef3b3bc4bd8",
+   "name": "AGR 2 (Farm Mechanization) Scheme Of Farmers Other Than SC/ST",
+   "facts": {
+    "sectors": [
+     "farm_mechanization"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "farm_mechanization"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/sseg10scp": {
+   "hash": "f5b8ca84476e2338",
+   "name": "Subsidy Scheme For Establishment Of Goat Unit (10+1) For Scheduled Caste People",
+   "facts": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "sc"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 45000,
+    "subsidy_percent": 50.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "sc"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 45000,
+    "subsidy_percent": 50.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/ssst-pts": {
+   "hash": "2c4b4a9214891cfd",
+   "name": "Stipend Scheme For Scheduled Tribes - Poultry Training Stipend",
+   "facts": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "st"
+    ],
+    "scheme_type": "training",
+    "max_amount_inr": 2000,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "st"
+    ],
+    "scheme_type": "training",
+    "max_amount_inr": 2000,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/gras": {
+   "hash": "0dcc12ff966d0119",
+   "name": "Gopal Ratna Award Scheme",
+   "facts": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 100000,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 100000,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/famcofg": {
+   "hash": "641d989b2c0d27d7",
+   "name": "Financial Assistance to Mussel Culture and Oyster Farming in Goa",
+   "facts": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "fishermen"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 40000,
+    "subsidy_percent": 50.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "fishermen"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 40000,
+    "subsidy_percent": 50.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/fgrmb-faascdmf": {
+   "hash": "0dff2b82c34451a9",
+   "name": "\"Financial Grant for Reactivation of Mechanised Boats\" under \"Financial Assistance for Availing Subsidy Components for the Development of Marine Fisheries\"",
+   "facts": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "fishermen"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 10000,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "fishermen"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 10000,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/spfrpcvwnmpcn-faascdmf": {
+   "hash": "a8469244fa028049",
+   "name": "\"Subsidy for the Purchase of Fiber-reinforced Plastic Cattamaran/ Vallam/ Wooden Nava/ Marine Plywood Canoe With Nets\" under \"Financial Assistance for Availing Subsidy Components for the Development of Marine Fisheries\"",
+   "facts": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "fishermen"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 100000,
+    "subsidy_percent": 50.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "fishermen"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 100000,
+    "subsidy_percent": 50.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/mmky-ntebwa": {
+   "hash": "a2649b370ad39617",
+   "name": "MMKY-New Tank Excavation Under Brackish Water Aquaculture",
+   "facts": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "women",
+     "persons_with_disabilities",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 60.0
+   },
+   "rejected": [
+    "max_amount_inr=840000"
+   ],
+   "raw": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "women",
+     "persons_with_disabilities",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 840000,
+    "subsidy_percent": 60.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/mmky-fanben": {
+   "hash": "1d175a21f5f20888",
+   "name": "MMKY-Financial Assistance for New Boat, Engine, and Net",
+   "facts": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "women",
+     "sc",
+     "st",
+     "persons_with_disabilities",
+     "fishermen"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 60.0
+   },
+   "rejected": [
+    "max_amount_inr=600000"
+   ],
+   "raw": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "women",
+     "sc",
+     "st",
+     "persons_with_disabilities",
+     "fishermen"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 600000,
+    "subsidy_percent": 60.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/aasfsv": {
+   "hash": "0b8cf927b7af416c",
+   "name": "Aushadhi Avam Sugandhit Fasal Shetra Vistar",
+   "facts": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 62500,
+    "subsidy_percent": 50.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 62500,
+    "subsidy_percent": 50.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/ihdpda": {
+   "hash": "80a766d9167f35e2",
+   "name": "Integrated Horticultural Development Program Through Diversification of Agriculture",
+   "facts": {
+    "sectors": [
+     "horticulture",
+     "seeds_inputs",
+     "irrigation_water"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 250,
+    "subsidy_percent": 75.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "horticulture",
+     "seeds_inputs",
+     "irrigation_water"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 250,
+    "subsidy_percent": 75.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/namo-shetkari-mahasanman-nidhi-yojana": {
+   "hash": "b579ca688e503342",
+   "name": "Namo Shetkari Mahasanman Nidhi Yojana",
+   "facts": {
+    "sectors": [
+     "credit_insurance"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 6000,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "credit_insurance"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 6000,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/ssvy": {
+   "hash": "30ae8d239e2854ed",
+   "name": "Sabji Shetra Vistar Yojana",
+   "facts": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 30000,
+    "subsidy_percent": 50.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 30000,
+    "subsidy_percent": 50.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/stlsmeghalaya": {
+   "hash": "22d9c1089894a787",
+   "name": "Seed Testing Laboratory Scheme",
+   "facts": {
+    "sectors": [
+     "seeds_inputs"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "training",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "seeds_inputs"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "training",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/mmky-iaftufffp": {
+   "hash": "6f0bfeca0e3d94a2",
+   "name": "\"Input Assistance to Farmers for Taking up Fish Farming in Farm Ponds\" Component of the \"Mukhyamantri Maschyajibi Kalyan Yojana\" Scheme",
+   "facts": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "women",
+     "persons_with_disabilities",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 400000,
+    "subsidy_percent": 60.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "fisheries"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "women",
+     "persons_with_disabilities",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 400000,
+    "subsidy_percent": 60.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/sfs": {
+   "hash": "6d020df0148d8a49",
+   "name": "Seed Farms Scheme",
+   "facts": {
+    "sectors": [
+     "seeds_inputs",
+     "crops",
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "seeds_inputs",
+     "crops",
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/oapsucmupt": {
+   "hash": "7f4d76ff23a7aad6",
+   "name": "Old Age Pension Scheme under Chief Minister’s Uzhavar Padhukappu Thittam",
+   "facts": {
+    "sectors": [
+     "other"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "pension",
+    "max_amount_inr": 1000,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "other"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "pension",
+    "max_amount_inr": 1000,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/ftis": {
+   "hash": "58eb200f96e5c57c",
+   "name": "Farmers Training Institute Scheme",
+   "facts": {
+    "sectors": [
+     "skills_training"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "training",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "skills_training"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "training",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/mdcas": {
+   "hash": "78e5353131f31223",
+   "name": "Maize Development through Cluster Approach Scheme",
+   "facts": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "crops"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/vi": {
+   "hash": "ed7370a5905399b9",
+   "name": "Vermicompost Ikai",
+   "facts": {
+    "sectors": [
+     "crops",
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 50000,
+    "subsidy_percent": 50.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "crops",
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 50000,
+    "subsidy_percent": 50.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/sh": {
+   "hash": "adc6bb95e22a6095",
+   "name": "Shednet House",
+   "facts": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "small_marginal_farmers",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 70.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "horticulture"
+    ],
+    "beneficiaries": [
+     "sc",
+     "st",
+     "small_marginal_farmers",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": null,
+    "subsidy_percent": 70.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/rdnccff-sw": {
+   "hash": "6754cf73a99839c1",
+   "name": "Relief During Natural Calamities Such as Cyclone, Flood or Fire (Sainik Welfare)",
+   "facts": {
+    "sectors": [],
+    "beneficiaries": [
+     "fishermen"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 40000,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [],
+    "beneficiaries": [
+     "fishermen"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 40000,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/apdccstaspstc": {
+   "hash": "880cfd9705c8da5d",
+   "name": "Assistance for Power Driven Chaff Cutter Scheme under Tribal Area Sub Plan (TASP- ST Category)",
+   "facts": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "st"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 18000,
+    "subsidy_percent": 75.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "st"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 18000,
+    "subsidy_percent": 75.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/fmscspscc": {
+   "hash": "5657faa2e6fd5182",
+   "name": "Fodder Minikits under Schedule Castes Sub Plan (SC Category)",
+   "facts": {
+    "sectors": [
+     "dairy_livestock",
+     "seeds_inputs"
+    ],
+    "beneficiaries": [
+     "sc"
+    ],
+    "scheme_type": "free_supply",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "dairy_livestock",
+     "seeds_inputs"
+    ],
+    "beneficiaries": [
+     "sc"
+    ],
+    "scheme_type": "free_supply",
+    "max_amount_inr": null,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/eebdsrs": {
+   "hash": "4cc2ba6ddcfdb1c8",
+   "name": "Establishment of Entrepreneur for Breed Development in Small Ruminant Sector (Sheep and Goat Farming)",
+   "facts": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "farmer_groups",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 5000000,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "dairy_livestock"
+    ],
+    "beneficiaries": [
+     "farmer_groups",
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 5000000,
+    "subsidy_percent": null
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/pcwfstfpi": {
+   "hash": "6d011c28caca5462",
+   "name": "Pipes Carrying Water From Source To Field-Pulses ISPOM",
+   "facts": {
+    "sectors": [
+     "irrigation_water"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 15000,
+    "subsidy_percent": 50.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "irrigation_water"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 15000,
+    "subsidy_percent": 50.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/pcwfsf": {
+   "hash": "d33efea3f0151be1",
+   "name": "Pipes Carrying Water From Source To Field",
+   "facts": {
+    "sectors": [
+     "irrigation_water"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 15000,
+    "subsidy_percent": 50.0
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "irrigation_water"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "subsidy",
+    "max_amount_inr": 15000,
+    "subsidy_percent": 50.0
+   }
+  },
+  "https://www.myscheme.gov.in/schemes/ft": {
+   "hash": "74734b85c6632a25",
+   "name": "Farmers Training",
+   "facts": {
+    "sectors": [
+     "skills_training"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 5000,
+    "subsidy_percent": null
+   },
+   "rejected": [],
+   "raw": {
+    "sectors": [
+     "skills_training"
+    ],
+    "beneficiaries": [
+     "general_farmers"
+    ],
+    "scheme_type": "grant",
+    "max_amount_inr": 5000,
+    "subsidy_percent": null
+   }
+  }
+ }
+}
